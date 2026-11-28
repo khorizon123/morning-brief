@@ -1,105 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Tech Stocks Enter Bear Market as AI Spending Fears Mount",
-        "gist": "US stocks posted their worst week in more than a year, with the S&P 500 closing over 10% below its October high and the Nasdaq down 20% from peak. Anthropic shares gave up most of their IPO gains, fal"
-      },
-      {
-        "section": "World",
-        "headline": "SEC Investigating Nvidia's Accounting Practices",
-        "gist": "The SEC is investigating Nvidia's accounting practices, according to people briefed on the matter, adding a fresh legal headache atop the fallout from former CEO Jensen Huang's ouster over an alleged "
-      },
-      {
-        "section": "World",
-        "headline": "Deutsche Bank Leak Reveals Deeper Russia and Epstein Ties",
-        "gist": "A fuller accounting of the 15 million-document Deutsche Bank whistleblower leak shows the bank processed $582mn in Epstein-linked payments, paid a Qatari royal $80,000 a month for consulting while doi"
-      },
-      {
-        "section": "World",
-        "headline": "UK and EU Strike Brexit 'Reset' Deal",
-        "gist": "Britain and the EU agreed a deal to ease trade in food and drink, offer 100,000 annual visas for young Europeans to study and work in the UK, and deepen security cooperation, with PM Andy Burnham sayi"
-      },
-      {
-        "section": "World",
-        "headline": "Trump Pushes Ukraine Peace Deal Before Democrats Take Congress",
-        "gist": "The Trump administration has told European officials it wants Kyiv and Moscow to reach a peace deal by early January, before Democrats take control of Congress in the new year. The push follows last w"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Nasdaq's Year of Gains Wiped Out in Single Week",
-        "gist": "A broad selloff erased the Nasdaq's entire 2026 gain, with every member of the Magnificent Seven falling and tech stocks losing more than $4 trillion in market value this week alone. Even Anthropic's "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "CVC Alleges Accounting Manipulation in Collapsed €3bn Advent Deal",
-        "gist": "CVC Capital Partners is accusing Advent International of accounting manipulation in a collapsed €3bn sale of Irca, an Italian pastry-ingredients maker, claiming the company's financial performance was"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Citigroup Underestimated UK Subsidiary Size by $35bn",
-        "gist": "Citigroup underestimated the size of a UK subsidiary by roughly $35bn due to errors in how it recorded trades, people familiar with the matter said. The bank injected extra capital into the unit over "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Apollo Walks Away From $2bn Manchester City Loan",
-        "gist": "Apollo Global Management scrapped a planned $2bn loan to Manchester City's parent company after an independent Premier League commission found the club breached financial rules; City denies wrongdoing"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Trump Threatens Tax on Firms Building Data Centers Abroad",
-        "gist": "President Trump said his administration would impose a \"tremendous tax\" or other penalties on US companies building data centers overseas, aiming to keep AI infrastructure and jobs onshore, though he "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Anthropic Mathematician Claims Riemann Hypothesis Proof Using Claude",
-        "gist": "Levent Alpöge, a mathematician at Anthropic, says he used the company's Claude chatbot to help produce a proof of the Riemann hypothesis, the 167-year-old conjecture about the distribution of prime nu"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Musk Defends Ousted Nvidia CEO Jensen Huang, Downplays His Own Power",
-        "gist": "At the New York Times' DealBook Summit, Elon Musk defended former Nvidia CEO Jensen Huang against his ouster over the China spy scandal, comparing the move to \"taking Michael Jordan off your team when"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Lenders Try to Stop Musk From Launching SpaceX's AI-Chip Collateral Into Space",
-        "gist": "Lenders backing a $43bn SpaceX debt package — secured by the company's advanced AI chips — have tried to bar Musk from firing that collateral into orbit, after he floated plans to cool AI data centers"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Elon Musk Tells DealBook Summit His $500m Midterm Spending Was 'Pretty Foolish'",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Isolated Amazon Indigenous Group Makes Rare First Contact",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Quebec-Style Supply Crunch Hits Champagne: French Production Down 38% on Frost and Drought",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Mountain Guide Uncovers Trove of Ice Age Cave Bear Skeletons in the Dolomites",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Manhattan Button Shop Keeps 10 Million Buttons in a Warehouse, Dressed the Pope and Madonna",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "'Emperor of El Salvador' Bukele Deploys 2,000 Troops to Haiti",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-11-22",
     "items": [
       {
@@ -620,6 +520,81 @@
       {
         "section": "Interesting",
         "headline": "619 Million People Worldwide Suffer Low-Back Pain, Up 60% Since 1990",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Iran Suspected in Repeat Strikes on Tankers in Strait of Hormuz",
+        "gist": "At least six vessels have been hit twice in so-called 'double tapping' attacks over the past two months, a tactic apparently meant to deter shipping through the Strait of Hormuz. The pattern suggests "
+      },
+      {
+        "section": "World",
+        "headline": "Argentina Loses Falklands Oil Drilling Challenge",
+        "gist": "A UN-backed maritime tribunal rejected Argentine President Javier Milei's bid to block an offshore oil project near the Falkland Islands, a venture islanders hope will transform their economy. Milei h"
+      },
+      {
+        "section": "World",
+        "headline": "Taiwan Holds Local Elections Seen as Dry Run for 2028 Presidential Vote",
+        "gist": "Taiwan voted Saturday in local elections for mayors and county magistrates, with the China-backed Kuomintang candidate Cheng Li-wun under scrutiny in Taipei's mayoral race. Beijing is watching results"
+      },
+      {
+        "section": "World",
+        "headline": "Trump's Nvidia Intervention Rattles Dollar and Treasuries",
+        "gist": "Trump's direct lobbying to reinstate Jensen Huang as Nvidia CEO is having knock-on effects beyond the stock itself, with analysts saying the political meddling has already dented confidence in the dol"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "NBA Lines Up €10bn in Private Capital for European Arenas",
+        "gist": "The NBA has secured pledges exceeding €10bn from private capital firms — including Blackstone, Apollo, Ares and Arctos — to fund arena construction and renovation ahead of its planned pan-European lea"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "AI-Driven Copper Theft Hits Japan's Shrines",
+        "gist": "A surge in copper prices tied to AI data-center demand has made ancient Japanese shrines a target for metal thieves, forcing priests to abandon traditional copper roofing in favor of cheaper steel. It"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "France's Credit Outlook Cut to Negative",
+        "gist": "S&P Global held France's sovereign rating at A+ but downgraded its outlook to negative, citing high public debt and weak growth prospects, and projecting a deficit of 5.3% of GDP in 2027. The move fol"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Jensen Huang Faces Closed-Door, Then Public, Congressional Testimony",
+        "gist": "Nvidia CEO Jensen Huang is set to testify before a House committee behind closed doors starting Tuesday over his affair with an alleged Chinese intelligence asset and allegations of mass smuggling of "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "US Air Force Cloud Platform Reportedly Hacked",
+        "gist": "Multiple outlets reported a hack of the US Air Force's cloud-computing platform, though the service declined to confirm details, saying only it takes 'prudent measures' to protect its systems. The rep"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Elon Musk Blames Others for Throttling Ukraine's Starshield Network, Despite Controlling SpaceX",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Dutch Tycoon Ends Up With Nearly All of England's Post-Brexit Fishing Quotas Meant for Small Operators",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Kenyan Doomsday Cult Leader Convicted of Manslaughter Over 123 Starvation Deaths",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "London Museum Reopens After Decade-Long, £437mn Renovation — Complete With a Chunk of 130-Tonne Sewer 'Fatberg' on Display",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "FIFA Hit by Cyberattack That Stole Personal and Business Data",
         "gist": ""
       }
     ]
