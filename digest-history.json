@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Measles Resurgence Traced to Vaccine Misinformation and Aid Cuts",
-        "gist": "The FT examines how measles, once considered eliminated in wealthy countries, has resurged globally, driven by vaccine misinformation, austerity and cuts to public health aid budgets. The US recently "
-      },
-      {
-        "section": "World",
-        "headline": "Mexico's Capture of 'El Chapo Isidro' Sparks Sinaloa Violence",
-        "gist": "Mexican authorities captured Fausto Isidro Meza-Flores, an FBI most-wanted trafficker known as 'El Chapo Isidro,' triggering violent unrest in Sinaloa state. He had been wanted for years for trafficki"
-      },
-      {
-        "section": "World",
-        "headline": "Bukele Deploys 2,000 Troops to Haiti to Praise From Locals",
-        "gist": "El Salvador's Nayib Bukele sent 2,000 troops into Haiti, a deployment drawing enthusiastic reception from thousands of Haitians amid the country's ongoing security collapse."
-      },
-      {
-        "section": "World",
-        "headline": "COP31 Climate Talks Stall Over Fossil Fuel Phase-Out Language",
-        "gist": "COP31 negotiators ran into a second day of overtime trying to break an impasse, with Saudi Arabia leading opposition to including fossil fuel phase-out language in the final agreement, and the EU rais"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "AI Server Prices Jump Up to 45% After Contracts Already Signed",
-        "gist": "Dell, HPE, Lenovo and Supermicro are demanding up to 45% more for AI server equipment months after deals were already signed, squeezing trading firms and data-center builders caught mid-contract. The "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Argentina's Borrowing Costs Jump as Milei's Popularity Slides",
-        "gist": "Argentina's borrowing costs rose as falling approval ratings for President Javier Milei rattled investors ahead of his re-election bid, complicating the libertarian leader's financing plans. The move "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Private Equity Co-Investors Flag Concerns Over 'Sell-to-Yourself' Deals",
-        "gist": "Co-investors in buyout funds are raising fresh concerns about continuation vehicles, where private equity firms sell portfolio assets to funds they also control, frustrated at being forced out of posi"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Traders Shift US Copper to China as Tariff Fears Ease",
-        "gist": "Traders have begun moving US copper to China to exploit an arbitrage opportunity created by an acute Chinese shortage and high local price premiums, as fears of Trump tariffs on the metal ease. The fl"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "China's Spy Agency Long Targeted AI Chip Acquisition, Officials Say",
-        "gist": "US officials say China's Ministry of State Security had been focused on helping Chinese companies acquire advanced AI chips well before the Nvidia espionage scandal that led to Jensen Huang's ouster. "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Cybersecurity Experts Say Tech Outages Are 'the New Normal'",
-        "gist": "Security experts say the recent wave of tech outages and disruptions — spanning air traffic control, banks and government networks — now represents a durable new normal rather than a one-off cluster o"
-      },
-      {
-        "section": "Interesting",
-        "headline": "US Forest Service Releases Trove of Declassified Bigfoot Documents",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Trump Signs Law Officially Ending Production of the Penny",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "UN Conference Fails to Pass Rules on Lethal Autonomous Weapons",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "UAE Turned Somali Civilian Airports Into Military Facilities US Forces Have Visited",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-11-23",
     "items": [
       {
@@ -595,6 +520,61 @@
       {
         "section": "Interesting",
         "headline": "FIFA Hit by Cyberattack That Stole Personal and Business Data",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Taiwan's Ruling Party Fails to Oust Taipei Mayor, China Warns of 'Secessionist' Forces",
+        "gist": "Taiwan's local elections saw the China-skeptic Kuomintang candidate Cheng Li-wun hold onto Taipei's mayorship, a setback for President Lai's Democratic Progressive Party ahead of the 2028 presidential"
+      },
+      {
+        "section": "World",
+        "headline": "Netanyahu Offers Rival Eisenkot First Turn as PM in Coalition Bid",
+        "gist": "Benjamin Netanyahu proposed letting main rival Gadi Eisenkot serve first as prime minister in a rotation arrangement, an attempt to break a deadlock as both men struggle to assemble a parliamentary ma"
+      },
+      {
+        "section": "World",
+        "headline": "UK's Benefits Agency Hit by Fresh Cyberattack",
+        "gist": "The Department for Work and Pensions took down most of its online services after a cyberattack, the latest in a string of incidents exposing weaknesses in UK government and critical infrastructure net"
+      },
+      {
+        "section": "World",
+        "headline": "Spain's Far Right Nears Power as Vox Set to Join Coalition",
+        "gist": "Spanish voters went to the polls with Vox positioned to emerge as junior partner in a People's Party-led government, marking a notable rightward shift in one of Europe's largest economies."
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Eli Lilly Goes on $34bn Dealmaking Spree With Obesity-Drug Windfall",
+        "gist": "Eli Lilly is plowing proceeds from its blockbuster weight-loss drugs into a $34bn string of acquisitions spanning a diverse array of assets, seeking to diversify beyond obesity treatments. The drugmak"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "AI Disruption Prompts US Law Firms to Delay Private Equity Deals",
+        "gist": "Private equity investors are pushing US law firms for assurances on how they'll adapt billing and staffing models to AI before signing off on new deals, causing delays in dealmaking. The concern: AI t"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "EU Weighs Delaying Repayment of Covid-Era Debt to Unlock Budget Deal",
+        "gist": "Brussels is considering rolling over repayments on debt taken out for the EU's pandemic-era recovery fund as a way to break a logjam in talks over the bloc's seven-year budget. The maneuver would free"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Margaret Atwood Battles Data-Center Tycoon Over 'Bird Sushi' Radio Tower on Canadian Island",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Mysterious Walker 'JinBushwick' Leads NYC Sidewalk-Tracking App by 3,300 Blocks",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Australian State Election Wipeout Makes 36-Year-Old Jess Wilson the Country's First 'Millennial' Premier",
         "gist": ""
       }
     ]
