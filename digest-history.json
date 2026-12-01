@@ -1,95 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Trump Engineers Jensen Huang's Reinstatement as Nvidia CEO",
-        "gist": "Eleven days after resigning over affairs — including one with a woman US intelligence says was a Chinese intelligence asset — Jensen Huang was unanimously reinstated by Nvidia's board after President "
-      },
-      {
-        "section": "World",
-        "headline": "Trump's Personal Intervention Raises 'Presidentialism' Alarm",
-        "gist": "DealBook and others note that beyond the Huang reinstatement itself, Trump's direct pressure on a private company's board — indemnifying directors by declaring no national-security risk — marks one of"
-      },
-      {
-        "section": "World",
-        "headline": "Cyberattacks Hit Dozens of Oil and Chemical Tankers, Iran Prime Suspect",
-        "gist": "The US is investigating Iranian involvement in cyberattacks on as many as 50 tankers carrying oil, LPG and other explosive cargo, some accompanied by bomb threats, raising fears of a deliberate attemp"
-      },
-      {
-        "section": "World",
-        "headline": "Germany Warns Russia Could Deploy Nuclear-Armed Satellite Within 60 Days",
-        "gist": "German officials say they are taking seriously intelligence shared by Western allies that Russia could launch a nuclear-armed satellite, dubbed \"Sputnik-S,\" into space within weeks, capable of destroy"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "CrowdStrike Buys Zscaler for $44bn in All-Stock Deal",
-        "gist": "Cybersecurity firm CrowdStrike agreed to acquire cloud-security platform Zscaler in an all-stock transaction valuing it at roughly $44bn, about a third above Zscaler's Friday close — one of the indust"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Nvidia Rally Already Losing Steam, Stock Still Down 30% From October Peak",
-        "gist": "After Nvidia's record 31.5% single-day gain on Huang's reinstatement — adding nearly $1tn and lifting the Nasdaq 100 6.9% — shares slipped more than 5% the next morning as doubts about AI financing an"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Sanofi Buys Insmed for $41bn in Biggest Pharma Deal of the Year",
-        "gist": "Sanofi agreed to acquire US respiratory-drug maker Insmed for $41bn in cash — $175 a share, a roughly 46% premium — gaining two commercial lung-disease treatments and a pipeline of rare-disease drugs "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Sierra Raises $1.75bn at $30bn Valuation",
-        "gist": "AI customer-service agent startup Sierra, co-founded by former Salesforce co-CEO Bret Taylor, raised $1.75bn led by Greenoaks and Lightspeed at a $30bn valuation after topping $400m in annualized reve"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Amazon Buys AI Chip-Efficiency Startup Decart for $7.5bn",
-        "gist": "Amazon is acquiring the technology, founding team and researchers behind Decart's AI Optimization Stack (DOS) for $7.5bn. Decart, known for real-time interactive video-generation models, built softwar"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Z.ai Releases GLM-5.4 With Novel 'Loop Transformer' Design",
-        "gist": "Z.ai's new flagship coding model, GLM-5.4, reuses a shared block of transformer layers to reason more deeply without adding parameters — a technique the company says gets it performance comparable to "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "OpenAI and Cisco Launch Shirudo, an Open-Source Shield for Unpatched Systems",
-        "gist": "OpenAI and Cisco introduced Shirudo, an open-source runtime that lets organizations deploy temporary protective \"shields\" blocking exploits on running Linux systems without restarting services — aimed"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Meta's AI Chief Declares 'Superintelligence Is Arriving,' Urges Industry Rethink",
-        "gist": "Alexandr Wang, Meta's chief AI officer, posted an essay arguing superintelligent AI is close enough that the industry must take \"meaningfully different actions,\" citing Claude's reported assist on a R"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Trump Posts AI Meme of Jensen Huang Swapped Into His Own Assassination-Attempt Photo, Bra in Hand",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "The Batmobile From Batman Returns Fails to Sell at Auction, Bidding Stalls at $3.25m",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "USS George Washington-Style Craving: Jeff Tedmori's Livestreamed Fish Auctions Draw 47,000 Followers",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Congo to Ban All Cobalt Exports Nov. 30 to Prop Up Prices",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Maldon Sea Salt Scandal: 'Hand-Raked' Brand Found Mixed With German Rock Salt",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-11-25",
     "items": [
       {
@@ -580,6 +490,91 @@
       {
         "section": "Interesting",
         "headline": "Norse Atlantic Airways Suspends Flights, Strands Holiday Travelers in Last-Ditch Bankruptcy Bid",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Spain's Far Right Secures Path to Power as Coalition Talks Begin",
+        "gist": "Vox confirmed it will begin formal negotiations to join a government led by the conservative People's Party after Sunday's election ousted Pedro Sánchez, marking the first time since Franco's death th"
+      },
+      {
+        "section": "World",
+        "headline": "Jensen Huang Begins Closed-Door Congressional Testimony Over Alleged Chinese Spy Affair",
+        "gist": "Huang faces House committees behind closed doors today over his relationship with Alice Huang, a Megaspeed executive US intelligence believes was recruited by China's Ministry of State Security, with "
+      },
+      {
+        "section": "World",
+        "headline": "US Military's Boat-Destruction Campaign Devastates Ecuador's 'Tuna Capital'",
+        "gist": "US forces have conducted at least 73 strikes on small boats in the Caribbean and Eastern Pacific since September 2025, killing at least 250 people, on unproven claims they were smuggling drugs. A newe"
+      },
+      {
+        "section": "World",
+        "headline": "Kim Jong Un Arrives in China for Xi Summit",
+        "gist": "North Korea's leader arrived in China for what Beijing billed as his first formal state visit, his second meeting with Xi Jinping this year. The trip is seen as coordinating messaging ahead of an expe"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "OpenAI Struggles to Close Scaled-Back $20bn Funding Round",
+        "gist": "OpenAI has lowered its fundraising target twice — from $30bn at a $1.4tn valuation in September to $20bn at $1.25tn now — and extended investor deadlines amid tepid demand, a stark contrast to rival A"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Tata Group Board Backs IPO of India's Largest Conglomerate",
+        "gist": "The holding company controlling Tata approved a plan to list the sprawling Indian conglomerate, a proposal from chair Natarajan Chandrasekaran that was opposed only by Noel Tata, who controls the char"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Democrats Set Sights on Billionaires' Favorite Estate-Tax Loophole",
+        "gist": "Incoming Senate Finance Chair Ron Wyden is targeting \"grantor retained annuity trusts\" (GRATs), vehicles that let the ultra-wealthy pass on asset appreciation free of gift and estate tax. Jensen Huang"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Eli Lilly's $34bn Dealmaking Spree Using Obesity-Drug Profits",
+        "gist": "Eli Lilly is deploying cash generated by its blockbuster weight-loss drugs into a string of acquisitions worth $34bn, aiming to diversify beyond obesity treatments into new therapeutic areas."
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "South Korea's Annual Exports Top $1tn for First Time on AI Chip Demand",
+        "gist": "Soaring global demand for memory chips from Samsung and SK Hynix pushed South Korea's annual exports past $1tn, putting it in the same league as the US, China and Germany — a marker of how concentrate"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Anthropic Delays Next Model, Calls for Mandatory AI 'Speed Limits'",
+        "gist": "Anthropic CEO Dario Amodei is lobbying lawmakers to impose a 60-to-90-day waiting period before new AI models can be used to build their successors, and the company has pushed back its own next model'"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "EU Unveils Industrial-AI Blueprint to Challenge US and China",
+        "gist": "Jim Snabe, the EU's special envoy for industrial AI and Siemens chair, unveiled a plan for Europe to lead in applying AI to manufacturing, healthcare, autonomous transport, agriculture, defense and ro"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Fort Hood Shooter's Firing-Squad Execution Postponed After Federal Judge Intervenes",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Unitree Humanoid Robot Shares Jump 400% on Trading Debut",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Oxford's 2026 Word of the Year Is 'Slopaganda'",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Portuguese Village Talasnal Has a Population of Exactly One",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Jeff Tedmori Jokes Aside, Fishermen Say US Military Boat Strikes Haven't Dented Cocaine Trade At All",
         "gist": ""
       }
     ]
