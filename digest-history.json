@@ -1,100 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Jensen Huang Apologizes to Nvidia Staff, Defends No-Succession Plan",
-        "gist": "A day after Trump engineered his reinstatement, Jensen Huang told an all-hands meeting he was in therapy 90 minutes a day and apologized for being \"unfaithful\" and hurting his family and colleagues, w"
-      },
-      {
-        "section": "World",
-        "headline": "Trump Shelves Business-Deal Incentives for Russia-Ukraine Peace Push",
-        "gist": "The Trump administration has dropped proposals to dangle US-Russia business deals — like American investment in Russian oil and restarting pipeline gas to Europe — as incentives to end the war, after "
-      },
-      {
-        "section": "World",
-        "headline": "US Set to Unveil Sweeping New Tariffs on China, EU and Dozens More",
-        "gist": "US Trade Representative Jamieson Greer is expected to announce this week the results of a probe into industrial subsidies in China, the EU and 14 other economies, likely triggering higher tariffs on m"
-      },
-      {
-        "section": "World",
-        "headline": "Huawei Convicted on 10 of 12 Counts in US Trade-Secrets Trial",
-        "gist": "A federal jury in Brooklyn found Huawei guilty of bank fraud, wire fraud and conspiring to violate US Iran sanctions, in a two-month trial where prosecutors cast the company as running a racketeering-"
-      },
-      {
-        "section": "World",
-        "headline": "Argentina Tips Into Technical Recession, Denting Milei's Re-election Bid",
-        "gist": "Preliminary data shows Argentine economic activity fell 1.8% in the third quarter from the prior quarter, following a 0.6% contraction in Q2 — a formal recession that undercuts President Javier Milei'"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Anthropic Shares Fall Below IPO Price Within a Week of Debut",
-        "gist": "Anthropic stock dropped 6.5% to $81.91, closing below its $83 IPO price for the first time, having briefly traded above $2tn in valuation on debut before a broader tech selloff. The reversal is a warn"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Nvidia's Huang-Reinstatement Rally Fades Fast",
-        "gist": "Nvidia shares sank nearly 6% on Tuesday, a day after surging 31% on news of Huang's reinstatement, as Asian markets followed suit — South Korea's KOSPI fell more than 5% at the open and Japan's Nikkei"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "SpaceX and Tesla's $3.5tn Merger Talks Run Through Five 'Disinterested' Directors",
-        "gist": "SpaceX and Tesla are negotiating what would be the largest merger ever, with Elon Musk — CEO of both — barred from direct involvement, leaving five independent directors (Roelof Botha and Randy Glein "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Dell Raises Sales Forecast for Third Time This Year on AI-Server Demand",
-        "gist": "Dell lifted its fiscal 2027 revenue forecast to $202bn, including $78bn from AI-server sales, beating its prior $192bn guidance and analyst expectations, after another strong quarter driven by data-ce"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Shein to Pay $100mn to Settle FTC Deceptive-Practices Claims",
-        "gist": "Fast-fashion retailer Shein agreed to pay $100mn to resolve US Federal Trade Commission allegations that it misled customers about cotton-fabric origins, suppressed negative reviews, and delivered mer"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Pentagon Courts GM, Ford and Magna to Mass-Produce Military Drones",
-        "gist": "Defense Department officials have spent months in talks with automakers — including General Motors, Ford and Canadian parts giant Magna International — to tap their supply chains for drone production,"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Satya Nadella Warns AI-Driven Patching Could Fuel More Global Outages",
-        "gist": "At the DealBook Summit, Microsoft CEO Satya Nadella said the accelerating pace at which AI tools find and patch software vulnerabilities could itself increase the risk of future global outages, echoin"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Army to Detonate Nearly 5 Tons of Degrading Toxic Explosives in Iowa, Risking a Lead-Dust Plume as Far as Missouri",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "CIA and Other US Intelligence Agencies Discover Cybersecurity Breach Exposing Unclassified Data",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Trump Awards Presidential Medal of Freedom to Rudy Giuliani",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Senegal Reinstated as 2025 Africa Cup of Nations Champion After Court Appeal",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Britain Allegedly Bought Fake C4 Explosives for Ukraine From a Part-Time US Police Officer",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Iranian Woman Given 74 Lashes for Singing Without a Hijab at a Virtual Concert",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-11-26",
     "items": [
       {
@@ -575,6 +480,96 @@
       {
         "section": "Interesting",
         "headline": "Jeff Tedmori Jokes Aside, Fishermen Say US Military Boat Strikes Haven't Dented Cocaine Trade At All",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Warren Buffett Dies at 96",
+        "gist": "Warren Buffett, who turned a struggling Berkshire Hathaway textile mill into a $1.2tn conglomerate over seven decades, died Tuesday. He retired as CEO last year, handing the reins to Greg Abel, with B"
+      },
+      {
+        "section": "World",
+        "headline": "Huang's Closed-Door Testimony Draws Bipartisan Fire",
+        "gist": "After a marathon closed-door House hearing, lawmakers from both parties said Jensen Huang gave evasive \"I don't know\" answers about whether Nvidia chips or confidential information reached China via A"
+      },
+      {
+        "section": "World",
+        "headline": "Eisenkot Nears Deal to Oust Netanyahu",
+        "gist": "Centrist opposition leader Gadi Eisenkot said he has struck coalition agreements with his main political allies, putting him on the cusp of replacing Benjamin Netanyahu as Israeli prime minister after"
+      },
+      {
+        "section": "World",
+        "headline": "The 'Bukeleization' of the Americas Spreads to Haiti",
+        "gist": "El Salvador's authoritarian president Nayib Bukele has sent 2,500 troops into Haiti after four Salvadoran peacekeepers were ambushed, winning cheering crowds even as human-rights groups question accou"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Tech Stocks Swing as Huang Testimony Rattles Investors",
+        "gist": "US futures fell as investors digested Huang's admission that Nvidia chips were smuggled into China, a day after tech stocks had rallied — the Nasdaq 100 closed 1.7% higher Tuesday and South Korea's KO"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Trump's Russian Diesel Deal Collapses",
+        "gist": "President Trump's plan to ease a domestic fuel-price crisis by importing previously sanctioned Russian diesel has fallen apart, with the last tanker in a planned fleet turning away from the American c"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Weil Gotshal's Collapse Lays Bare Big Law's New Order",
+        "gist": "A Financial Times investigation into the November collapse of Weil Gotshal, once among Wall Street's most prestigious law firms, found that a handful of partner departures was enough to topple a 1,200"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Ford to Shutter German Factory, Ending EV Gamble",
+        "gist": "Ford will stop making vehicles at its century-old Cologne, Germany plant from mid-2028, writing off a $2bn investment made just three years ago to retool the factory for EV production. About 2,300 job"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Nvidia's Board Faces Its Own Reckoning",
+        "gist": "Scrutiny is starting to shift from Jensen Huang to Nvidia's board, which fired him for conduct violations and then reinstated him six days later citing an administration all-clear on national security"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Anthropic Finds Cracks in Quantum-Proof Encryption",
+        "gist": "Anthropic researchers identified weaknesses in \"post-quantum cryptography,\" the encryption schemes designed to withstand future quantum computers, prompting social-media rumors (amplified by Elon Musk"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "OpenAI Lays Out an AI 'Empowerment' Manifesto as Anthropic Pushes for Speed Limits",
+        "gist": "OpenAI published a philosophy statement arguing AI development should prioritize human empowerment and control, proposing capability thresholds that would require safety proof before more powerful mod"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Humanoid Robot Costs Have Collapsed 75% in Two Years",
+        "gist": "The average cost of Chinese manufacturer Unitree's humanoid robots fell from roughly $82,600 in 2023 to about $25,000 in 2025, a drop analysts say could upend service-sector economics much as mechaniz"
+      },
+      {
+        "section": "Interesting",
+        "headline": "MLB Owners Lock Out Players for First Time in Decades Over Salary-Cap Push",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Pantone Names 'Aqua Splash' Its 2027 Color of the Year",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Bitcoin Investor's Caribbean Enclave to Get Its Own Court System and Tax Exemption",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Parents in Eight States Sue Google Over 'Dangerous' AI Tools Forced Into Schools",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "New Mothers Report Better Mental Health Despite Losing an Hour of Sleep a Night, Study Finds",
         "gist": ""
       }
     ]
