@@ -1,85 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "items": [
-      {
-        "section": "World",
-        "headline": "US Readies Sweeping New Tariffs on China, EU, Japan, South Korea and India",
-        "gist": "The Trump administration proposed tariffs ranging from 15-40% on goods from 14-plus economies, accusing them of running unfair trade practices including subsidies and excess manufacturing capacity. US"
-      },
-      {
-        "section": "World",
-        "headline": "Asia's Markets Have Been Hit Far Harder Than America's by the AI Shakeout",
-        "gist": "Since Jensen Huang's November 11th resignation as Nvidia CEO, Japan's Nikkei is down 6%, while South Korea's KOSPI and Taiwan's TAIEX have each fallen 12% — steeper drops than the S&P 500, despite non"
-      },
-      {
-        "section": "World",
-        "headline": "Nvidia Put on S&P Downgrade Watch Days After Huang's Reinstatement",
-        "gist": "S&P placed Nvidia on a downgrade watchlist, warning that the long tenures of certain board members may have 'compromised their independence' and questioning whether corporate governance kept pace with"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Todd Boehly Consortium Agrees to Buy Lukoil's International Assets",
-        "gist": "A group led by Dodgers owner Todd Boehly, including the US International Development Finance Corporation, agreed to acquire the overseas assets of sanctioned Russian oil giant Lukoil — refineries, pet"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "FCC Clears SpaceX to Launch 1 Million Satellites for Orbital Data Centers",
-        "gist": "America's FCC approved SpaceX's request to launch up to 1 million satellites to build what Musk calls 'a constellation of data centres in space,' a dramatic expansion from the fewer than 17,000 satell"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Hybrid Capital — Debtlike Preferred Equity — Becomes Private Equity's Hot New Asset Class",
-        "gist": "Major private-markets firms are pivoting hard into 'hybrid' deals — preferred equity, convertible financings and other debt-equity structures — to break a logjam of unsold buyout assets purchased at h"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "EasyJet Profits Collapse 96%, Norse Atlantic Suspends Flights",
-        "gist": "EasyJet's annual profit fell from £658m to just £24m, blamed on soaring jet fuel costs and weak consumer demand, in its last results before Apollo takes the airline private in the spring. Norwegian ri"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Amazon's AI Agents Found and Exploited a Zero-Day With No Human Help",
-        "gist": "Amazon said AI agents running on Cairn, an open-source penetration-testing framework, discovered and exploited a zero-day vulnerability in a medical-imaging AI application on a university server with "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Cognition Ships SWE-2.1, Roughly Doubling Its Coding Benchmark Score",
-        "gist": "Cognition released SWE-2.1, an upgraded coding and agent model built with reinforcement learning on top of Kimi K3, which roughly doubles its predecessor's score on the Terminal-Bench 4.1 coding bench"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "OpenAI's GPT-6 Models Can Design New Proteins Without Specialized Biology Tools",
-        "gist": "OpenAI said its GPT-6 models can design novel proteins using general reasoning and code alone, without invoking dedicated biology-specific models — lab tests with a research partner confirmed some of "
-      },
-      {
-        "section": "Interesting",
-        "headline": "Trump Administration Quietly Drops Plan to Dangle Business Deals as Russia-Ukraine Peace Incentive",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "China Launches Pakistani Fighter Pilot Into Space in First Foreign-National Mission",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Macy's Thanksgiving Parade Postponed for First Time in 100 Years Over High Winds",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Scientists Use Slime Molds to Solve Public Transit Network Planning Problems",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Army's Controlled Detonation of 10,000 Pounds of Toxic Explosives in Iowa Goes 'Better Than Expected'",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-11-27",
     "items": [
       {
@@ -570,6 +490,96 @@
       {
         "section": "Interesting",
         "headline": "New Mothers Report Better Mental Health Despite Losing an Hour of Sleep a Night, Study Finds",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "items": [
+      {
+        "section": "World",
+        "headline": "US-Iran Fighting in Strait of Hormuz Hits Highest Intensity Since Summer",
+        "gist": "American forces are intercepting roughly a dozen Iranian drones a day over the Strait of Hormuz, but Iranian drones and missiles still struck at least 15 commercial ships in two weeks of November, and"
+      },
+      {
+        "section": "World",
+        "headline": "Jensen Huang Faces Public Senate Grilling as Nvidia's Own Lawyer Contradicts Him",
+        "gist": "Nvidia CEO Jensen Huang testifies publicly before the Senate Banking Committee today after Tuesday's 11-hour closed-door House session drew bipartisan accusations of evasiveness. Nvidia's general coun"
+      },
+      {
+        "section": "World",
+        "headline": "Warren Buffett's Death Triggers $163bn Philanthropic Scramble and Succession Test",
+        "gist": "Following Buffett's death Tuesday at 96, his family foundations must now spend at least $8bn a year to avoid tax penalties on the $163bn in Berkshire shares he left them. Attention is turning to CEO G"
+      },
+      {
+        "section": "World",
+        "headline": "AI Models' Encryption-Cracking Discovery Triggers NSA Warning and Crypto Selloff",
+        "gist": "Anthropic, Apple, Google, OpenAI, Amazon, Microsoft and others issued a joint call for rapid adoption of post-quantum cryptography after the NSA warned that AI companies had disclosed discoveries posi"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Trump's Russian Diesel Deal Collapses as Last Tanker Turns Away",
+        "gist": "President Trump's plan to import up to 35 million barrels of sanctioned Russian diesel to ease pump prices has fallen apart, with the final tanker in the planned fleet now sailing away from the US coa"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Exxon Pours $10bn Into Refining as Diesel Crack Spreads Hit Records",
+        "gist": "ExxonMobil is squeezing maximum diesel output from its 123-year-old Beaumont, Texas refinery — now the largest in its fleet after a 2023 expansion — as war-related plant losses in Russia and the Middl"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Databricks, Vinted in Talks for Blockbuster New Valuations",
+        "gist": "Cloud data company Databricks is reportedly negotiating a funding round led by TPG that would value it at $232bn, while secondhand clothing marketplace Vinted is in talks for a round valuing it around"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Tesla-SpaceX Merger Talks Take Center Stage at Tesla Shareholder Meeting",
+        "gist": "Tesla holds its annual shareholder meeting today in Austin, with investors pressing for details on the long-rumored all-stock merger with Elon Musk's SpaceX, a deal that could create one of the world'"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Salesforce Shares Drop 10% on Weak Guidance Amid AI Disruption Fears",
+        "gist": "Salesforce guided to $12.2bn in quarterly sales, below analyst estimates, sending shares down 10% in after-hours trading. Investors worry the company's core customer-management software could be rende"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Nvidia's Nemotron 4 and Amazon's Trillion-Parameter Ergo Model Launch Open-Weights Race",
+        "gist": "Nvidia unveiled Nemotron 4, a family of open models aimed at long coding and knowledge-work agents, with the first version due early 2027. Separately, Amazon released Ergo, its first open-weights mode"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Cryptography Researchers Downplay Severity of Anthropic's Quantum-Crypto Discovery",
+        "gist": "While Anthropic's finding of a theoretical weakness in post-quantum, lattice-based cryptography spooked markets and prompted an NSA advisory, an independent cryptography review group says the attack i"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Flock Safety Cuts 28% More Staff as Surveillance Camera Network Faces Scrutiny",
+        "gist": "Flock Safety, which operates more than 120,000 license-plate-reading cameras across the US, is cutting 28% of its staff after already trimming 18% in October. The AI-powered camera network has drawn p"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Michael Caine, Who Played a Deadpan Scrooge Opposite Kermit the Frog, Dies at 93",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Iceland Supermarket to Open First UK High-Street Branch in the Falkland Islands, Right as Argentina Restates Its Claim",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Trump Floated Having the Government Take a Stake in Nvidia",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Jensen Huang Made a Surprise Appearance at His Own Scandal-Plagued Company's Conference and Joked About Being 'Gone for a Couple of Weeks'",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Qantas to Give Ultra-Long-Haul Flyers Hollow Cutlery to Save Weight",
         "gist": ""
       }
     ]
