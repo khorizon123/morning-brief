@@ -1,100 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "items": [
-      {
-        "section": "World",
-        "headline": "UK Benefits System Knocked Offline in Latest Cyberattack Wave",
-        "gist": "The UK government was forced to take much of its benefits system offline following a cyber incident at the Department for Work and Pensions, the latest in a string of attacks exposing weaknesses in cr"
-      },
-      {
-        "section": "World",
-        "headline": "EU Budget Talks Stall as Leaders Brace for Possible Le Pen Presidency",
-        "gist": "EU leaders made little progress on the bloc's shared seven-year budget after fractious negotiations over defence spending, casting doubt on reaching a deal by year-end. Paris and Berlin are separately"
-      },
-      {
-        "section": "World",
-        "headline": "China's Household Deleveraging Stokes Deflation Fears",
-        "gist": "Chinese households have been cutting back on debt at the fastest pace in decades, a signal of weak domestic confidence even as Chinese shares soared by the most in two years after policymakers backed "
-      },
-      {
-        "section": "World",
-        "headline": "Pablo Hernández de Cos Named Next ECB President",
-        "gist": "Eurozone countries endorsed Pablo Hernández de Cos, a dovish former Bank of Spain governor, to succeed Christine Lagarde as ECB president when she departs in February. The Netherlands dropped its push"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Tech Stocks Rebound in Shortened Post-Thanksgiving Session",
-        "gist": "US tech stocks bounced back on a shortened Black Friday trading day, the latest swing in a month that has wiped out the Nasdaq's entire 2026 gains and then partly clawed them back. Investors' once-uns"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Nvidia Halts Advanced Chip Sales to Four Southeast Asian Countries",
-        "gist": "Nvidia told manufacturing partners to stop shipping AI servers to Malaysia, Singapore, Thailand and Indonesia, as Washington steps up export controls aimed at preventing advanced chips from being smug"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "CVC-Advent Dispute and Kirkland & Ellis Face Backlash Over 'Sell-to-Yourself' Deals",
-        "gist": "Private equity co-investors are escalating complaints that contracts drafted by law firms including Kirkland & Ellis strip them of the right to sue fund managers when assets are flipped into 'continua"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Ellison Family Piles Up $87bn in Debt to Build Hollywood Empire",
-        "gist": "Larry and David Ellison have pushed credit markets to their limits, saddling Skydance with $87bn in obligations as they take control of Paramount, Warner Bros Discovery and franchises from Harry Potte"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "SAP Weighs Cutting 10,000 Jobs to Prepare for AI Disruption",
-        "gist": "SAP is considering sacking about 10,000 people, nearly a tenth of its workforce, according to Bloomberg, as Europe's biggest software company braces for AI to upend both its own operations and its sof"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "OpenAI Appears to Pull Back on Model Performance to Cut Costs",
-        "gist": "OpenAI's latest Astra 6.2 and Sol 6.2 updates show significant reductions in reasoning depth and output length compared with prior versions, suggesting the company is prioritizing cost efficiency over"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Amazon's AI Pen-Testing Agents Found and Exploited a Zero-Day Unassisted",
-        "gist": "Amazon said AI agents running on Cairn, an open-source penetration-testing framework, autonomously discovered and exploited a previously unknown ('zero-day') vulnerability in a medical-imaging applica"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "AI Data-Center Boom Strains US Defence Manufacturing",
-        "gist": "Boeing and other major US defence contractors are wrestling with ballooning order backlogs as a surge in both air travel and AI-driven military-tech spending collide, squeezing an already stressed pro"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Elon Musk Promises Every American Child a SpaceX Share — But Only If They Have an 'Active' Trump Investment Account",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "NYT's AI Projects Editor Writes All His Articles on a 1950s Olivetti Typewriter",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Argentina Bans Its Own Central Bank From Printing Money to Fund Government Spending",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "London's Furry 'Mirumi' Bag Charms Latch Onto Purses and Turn Their Heads at the Sound of Your Voice",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Turkish Officials Deploy Drones and Traps to Hunt a Lion Near Istanbul — Then Say There Was No Lion",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "619 Million People Worldwide Suffer Low-Back Pain, Up 60% Since 1990",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-11-28",
     "items": [
       {
@@ -580,6 +485,96 @@
       {
         "section": "Interesting",
         "headline": "Qantas to Give Ultra-Long-Haul Flyers Hollow Cutlery to Save Weight",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Jensen Huang's Senate Grilling Leaves Nvidia's Washington Backing in Doubt",
+        "gist": "Huang faced a bruising three-hour public hearing before the Senate Banking Committee, admitting under oath for the first time that Nvidia chips are being smuggled into China and that he never disclose"
+      },
+      {
+        "section": "World",
+        "headline": "AI-Driven Encryption Fears Trigger Bitcoin Crash and NSA Warning",
+        "gist": "The NSA and a joint group of tech giants — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — urged rapid adoption of post-quantum cryptography after disclosures that AI mode"
+      },
+      {
+        "section": "World",
+        "headline": "OpenAI's Revenue Growth Falls Short, Rattling AI Trade",
+        "gist": "OpenAI's annualized revenue reached $50 billion at the end of November, about 20% below its internal target, the Wall Street Journal reported, with weak uptake of its newest model cited as a factor. T"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Cognition's Valuation Triples to $78bn in Three Months",
+        "gist": "AI coding startup Cognition raised over $3 billion in fresh funding at a $78 billion valuation, up from $48 billion just three months earlier and $26 billion in May. The jump is justified by revenue g"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Jobs Report and Fed Meeting Loom as Markets Digest Huang Fallout",
+        "gist": "Investors are awaiting Friday's US jobs report, with economists forecasting about 90,000 new positions added in November, down from 165,000 the prior month, with unemployment expected to hold at 4.1%."
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Elliott Nudges Northern Star Toward $25.6bn Gold Fields Takeover",
+        "gist": "Activist investor Elliott Management, holding roughly 6% of Northern Star Resources, is pushing the Australian gold miner's board to engage with a sweetened cash-and-shares takeover offer from South A"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Anthropic Set for Fast-Track Nasdaq 100 Entry",
+        "gist": "Anthropic will be added to the Nasdaq 100 on December 21 under the exchange's new 'fast-entry' rules, a move expected to trigger a wave of buying from index-tracking funds. Separately, TeraWulf, Anthr"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Amazon's Ergo and a New Wave of Open-Weight Models Launch Agentic AI Race",
+        "gist": "Amazon unveiled Ergo, a frontier open-weights model built for agentic coding workflows that generates 400 output tokens per second on Amazon Bedrock and works with tools like Claude Code and OpenCode."
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "AWS Finds AI Systems Are Now the Fastest-Growing Hacker Target",
+        "gist": "Amazon's MadPot honeypot network recorded roughly 800% growth in exploit attempts against AI systems between the first and third quarters of 2026, compared with about 80% growth for other technology t"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "DeepSeek May Withhold Its Most Powerful Models Over Security Risk",
+        "gist": "Chinese AI lab DeepSeek says it may abandon its open-weights release strategy if the risks posed by its most capable models match or exceed those of leading frontier labs. The company says it remains "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Bill Gates Urges Congress to Regulate AI's Economic and Safety Risks",
+        "gist": "Microsoft co-founder Bill Gates wrote an open letter to incoming lawmakers calling AI a transformative technology with very real economic and safety risks, urging that frontier labs be required to sha"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Senator Asks Jensen Huang If He Believes Elvis Is Still Alive, Mid-Grilling Over Chinese Spy Affair",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Russia Claims Britain and France Plotted to Seize Kaliningrad Based on a Call That Never Happened",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "China Proposes Mandatory 'Kill Switch' for Humanoid Robots' Emotional Companionship Mode",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "J. Pierpont Morgan's 44-Pound Silver Tureen Sells for $15.8 Million",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Oscars Move to YouTube in 2029 Despite $60 Million Annual Pay Cut",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "College Senior Turns Joke Sweatshirt Mocking a Campus Fashion Trend Into $30,000 Business",
         "gist": ""
       }
     ]
