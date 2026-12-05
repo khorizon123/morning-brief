@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Iran Suspected in Repeat Strikes on Tankers in Strait of Hormuz",
-        "gist": "At least six vessels have been hit twice in so-called 'double tapping' attacks over the past two months, a tactic apparently meant to deter shipping through the Strait of Hormuz. The pattern suggests "
-      },
-      {
-        "section": "World",
-        "headline": "Argentina Loses Falklands Oil Drilling Challenge",
-        "gist": "A UN-backed maritime tribunal rejected Argentine President Javier Milei's bid to block an offshore oil project near the Falkland Islands, a venture islanders hope will transform their economy. Milei h"
-      },
-      {
-        "section": "World",
-        "headline": "Taiwan Holds Local Elections Seen as Dry Run for 2028 Presidential Vote",
-        "gist": "Taiwan voted Saturday in local elections for mayors and county magistrates, with the China-backed Kuomintang candidate Cheng Li-wun under scrutiny in Taipei's mayoral race. Beijing is watching results"
-      },
-      {
-        "section": "World",
-        "headline": "Trump's Nvidia Intervention Rattles Dollar and Treasuries",
-        "gist": "Trump's direct lobbying to reinstate Jensen Huang as Nvidia CEO is having knock-on effects beyond the stock itself, with analysts saying the political meddling has already dented confidence in the dol"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "NBA Lines Up €10bn in Private Capital for European Arenas",
-        "gist": "The NBA has secured pledges exceeding €10bn from private capital firms — including Blackstone, Apollo, Ares and Arctos — to fund arena construction and renovation ahead of its planned pan-European lea"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "AI-Driven Copper Theft Hits Japan's Shrines",
-        "gist": "A surge in copper prices tied to AI data-center demand has made ancient Japanese shrines a target for metal thieves, forcing priests to abandon traditional copper roofing in favor of cheaper steel. It"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "France's Credit Outlook Cut to Negative",
-        "gist": "S&P Global held France's sovereign rating at A+ but downgraded its outlook to negative, citing high public debt and weak growth prospects, and projecting a deficit of 5.3% of GDP in 2027. The move fol"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Jensen Huang Faces Closed-Door, Then Public, Congressional Testimony",
-        "gist": "Nvidia CEO Jensen Huang is set to testify before a House committee behind closed doors starting Tuesday over his affair with an alleged Chinese intelligence asset and allegations of mass smuggling of "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "US Air Force Cloud Platform Reportedly Hacked",
-        "gist": "Multiple outlets reported a hack of the US Air Force's cloud-computing platform, though the service declined to confirm details, saying only it takes 'prudent measures' to protect its systems. The rep"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Elon Musk Blames Others for Throttling Ukraine's Starshield Network, Despite Controlling SpaceX",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Dutch Tycoon Ends Up With Nearly All of England's Post-Brexit Fishing Quotas Meant for Small Operators",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Kenyan Doomsday Cult Leader Convicted of Manslaughter Over 123 Starvation Deaths",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "London Museum Reopens After Decade-Long, £437mn Renovation — Complete With a Chunk of 130-Tonne Sewer 'Fatberg' on Display",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "FIFA Hit by Cyberattack That Stole Personal and Business Data",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-11-29",
     "items": [
       {
@@ -575,6 +500,91 @@
       {
         "section": "Interesting",
         "headline": "College Senior Turns Joke Sweatshirt Mocking a Campus Fashion Trend Into $30,000 Business",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Nvidia Can't File Its Own Financial Results, Citing Huang-Linked Control Weaknesses",
+        "gist": "Nvidia missed its SEC quarterly filing deadline, disclosing “material weaknesses” in internal financial controls tied to Jensen Huang's conduct and saying prior statements from auditor Pricewaterhouse"
+      },
+      {
+        "section": "World",
+        "headline": "US Payrolls Shrink Unexpectedly as Workforce Contracts",
+        "gist": "The US economy lost 6,000 jobs in November, far below the roughly 90,000 gain economists expected, with leisure and hospitality hit hardest. Unemployment nonetheless fell to 4%, reflecting a shrinking"
+      },
+      {
+        "section": "World",
+        "headline": "Supreme Court Clears Way for First US Military Firing-Squad Execution Since 1961",
+        "gist": "The Supreme Court denied a last-minute stay, allowing the execution of Nidal Hasan, the former Army major who killed 13 people at Fort Hood in 2009, to proceed by firing squad. It marks the Army's sec"
+      },
+      {
+        "section": "World",
+        "headline": "John Bolton Sentenced to Six Months for Mishandling Classified Material",
+        "gist": "Trump's former national security adviser was sentenced to six months in prison and a $2.25 million fine for illegally retaining classified information used in his memoir, which was sharply critical of"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "MLB Owners Lock Out Players Over Salary Cap, With Private Equity Watching Closely",
+        "gist": "Major League Baseball locked out its players this week after owners proposed a roughly $260 million salary cap paired with a payroll floor and shared local TV revenue — a package aimed at lifting fran"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Crypto Selloff Deepens as Encryption Fears Persist, Bitcoin Hits Two-Year Low",
+        "gist": "Bitcoin fell to its lowest level in more than two years after Anthropic, Apple, Google, OpenAI and others joined the NSA in urging rapid adoption of post-quantum cryptography, reviving fears that AI c"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Nasdaq Slides as OpenAI Revenue Miss Compounds Huang Fallout",
+        "gist": "Tech stocks fell sharply, with the Nasdaq down roughly 2.3-2.4% at one point, as investors digested both Huang's rocky Senate appearance and a Wall Street Journal report that OpenAI's revenue growth i"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Anthropic and OpenAI Systems Found Vulnerable to Chinese State Hackers",
+        "gist": "Independent security reviews found that Anthropic's and OpenAI's systems lack sufficient protections against sophisticated state-backed cyberattacks aimed at stealing model weights and other sensitive"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Startup Wants to Put Data Centers on Floating Ocean Buoys",
+        "gist": "Oregon startup Panthalassa is launching a 170-foot steel vessel that converts wave motion into electricity to power an onboard data center, aiming to sidestep the land, permitting and grid constraints"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "NATO Stages Record Cyber War-Game as Encryption Fears Mount",
+        "gist": "NATO ran its largest-ever coordinated cyberattack simulation in Estonia this week, rehearsing responses to potentially destructive hacks on European infrastructure. The exercise lands amid a broader w"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Cuban Military Scrambles Soviet-Era Jet Over Canadian Pilot's Leaflet-and-Jerky Stunt Dubbed 'Operation Meatstick'",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "US F-16 Crashes Into Strait of Hormuz; Pilot Rescued by Drone Boat",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Explosion at Secretive Russian Nuclear Weapons Facility Kills Five",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Grand Theft Auto VI's Inclusion of Taiwanese Flag Triggers Chinese Censorship Campaign",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Wholesale Price of a One-Carat Lab-Grown Diamond Has Collapsed From $2,100 to $83 Since 2020",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Moscow Summons UK and French Envoys Over Fake Transcript of a Phone Call That Never Took Place",
         "gist": ""
       }
     ]
