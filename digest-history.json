@@ -1,60 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Taiwan's Ruling Party Fails to Oust Taipei Mayor, China Warns of 'Secessionist' Forces",
-        "gist": "Taiwan's local elections saw the China-skeptic Kuomintang candidate Cheng Li-wun hold onto Taipei's mayorship, a setback for President Lai's Democratic Progressive Party ahead of the 2028 presidential"
-      },
-      {
-        "section": "World",
-        "headline": "Netanyahu Offers Rival Eisenkot First Turn as PM in Coalition Bid",
-        "gist": "Benjamin Netanyahu proposed letting main rival Gadi Eisenkot serve first as prime minister in a rotation arrangement, an attempt to break a deadlock as both men struggle to assemble a parliamentary ma"
-      },
-      {
-        "section": "World",
-        "headline": "UK's Benefits Agency Hit by Fresh Cyberattack",
-        "gist": "The Department for Work and Pensions took down most of its online services after a cyberattack, the latest in a string of incidents exposing weaknesses in UK government and critical infrastructure net"
-      },
-      {
-        "section": "World",
-        "headline": "Spain's Far Right Nears Power as Vox Set to Join Coalition",
-        "gist": "Spanish voters went to the polls with Vox positioned to emerge as junior partner in a People's Party-led government, marking a notable rightward shift in one of Europe's largest economies."
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Eli Lilly Goes on $34bn Dealmaking Spree With Obesity-Drug Windfall",
-        "gist": "Eli Lilly is plowing proceeds from its blockbuster weight-loss drugs into a $34bn string of acquisitions spanning a diverse array of assets, seeking to diversify beyond obesity treatments. The drugmak"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "AI Disruption Prompts US Law Firms to Delay Private Equity Deals",
-        "gist": "Private equity investors are pushing US law firms for assurances on how they'll adapt billing and staffing models to AI before signing off on new deals, causing delays in dealmaking. The concern: AI t"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "EU Weighs Delaying Repayment of Covid-Era Debt to Unlock Budget Deal",
-        "gist": "Brussels is considering rolling over repayments on debt taken out for the EU's pandemic-era recovery fund as a way to break a logjam in talks over the bloc's seven-year budget. The maneuver would free"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Margaret Atwood Battles Data-Center Tycoon Over 'Bird Sushi' Radio Tower on Canadian Island",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Mysterious Walker 'JinBushwick' Leads NYC Sidewalk-Tracking App by 3,300 Blocks",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Australian State Election Wipeout Makes 36-Year-Old Jess Wilson the Country's First 'Millennial' Premier",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-11-30",
     "items": [
       {
@@ -585,6 +530,86 @@
       {
         "section": "Interesting",
         "headline": "Moscow Summons UK and French Envoys Over Fake Transcript of a Phone Call That Never Took Place",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Chuck Schumer to Retire, Ending Nearly Five Decades in Congress",
+        "gist": "Senate Democratic leader Chuck Schumer announced he will not seek re-election in 2028, closing out a career in Congress that began in 1980. The decision opens a leadership question for Senate Democrat"
+      },
+      {
+        "section": "World",
+        "headline": "Fort Hood Shooter Executed by Firing Squad",
+        "gist": "Nidal Hasan was executed yesterday after the Supreme Court cleared the way by denying a last-minute stay, marking the US military's first service-member execution by firing squad since World War II. W"
+      },
+      {
+        "section": "World",
+        "headline": "CIA Director Confirms Alice Huang's Ties to Chinese Intelligence",
+        "gist": "In his first public comments on the Nvidia scandal, the CIA director broadly confirmed that Alice Huang, the Megaspeed executive at the center of allegations against Jensen Huang, had ties to Chinese "
+      },
+      {
+        "section": "World",
+        "headline": "China Tests Space-Based Weapon, US Official Says",
+        "gist": "A US official said China has tested a weapon designed for use in space, raising fresh concerns about the militarization of orbit. Few details were given about the nature of the test or the weapon invo"
+      },
+      {
+        "section": "World",
+        "headline": "Venezuelan Opposition Leader Machado's Motorcade Attacked by Government Supporters",
+        "gist": "Pro-government crowds pelted María Corina Machado's motorcade with stones and threw projectiles at her inside a church, as the formerly exiled opposition leader continues to push for new elections in "
+      },
+      {
+        "section": "World",
+        "headline": "US Pilot Rescued After F-16 Downed Near Strait of Hormuz",
+        "gist": "A US F-16 crashed into the Strait of Hormuz, with Trump confirming the incident but not specifying whether the jet was shot down; the pilot was rescued. The crash comes amid intensifying US-Iran clash"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "NYSE and Nasdaq Expand to Near-24-Hour Trading",
+        "gist": "Starting tonight, the New York Stock Exchange and Nasdaq will let investors trade for 23 hours a day, five days a week, catering to the growing share of volume coming from overseas and crypto-hours tr"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Dollar Hits Strongest Level Since March 2025 on 'Yield Supremacy'",
+        "gist": "The US dollar has surged nearly 10% against a basket of peer currencies, reaching its strongest level since March 2025, as relatively high US yields continue to draw capital despite political turbulen"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Mercedes Workers Accept Longer Hours to Save German Plants",
+        "gist": "Mercedes-Benz workers agreed to extended working hours in exchange for the company committing €7bn to invest in vehicle assembly and component facilities in Germany, averting planned plant closures. T"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Bankers Grumble That Big Tech Is Both Cause and Cure of AI Cyber-Risk",
+        "gist": "Financial executives are privately frustrated that they must pay Big Tech firms for cybersecurity protections against AI-driven threats that those same companies' models are partly responsible for cre"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "AI Text Watermarking Is Getting Easier, But Tech Firms Are Reluctant to Use It",
+        "gist": "Detecting LLM-generated text has long relied on heuristic tools like Pangram or Turnitin that look for tells such as clichéd phrasing, but new watermarking techniques that embed statistical signals di"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Smucker's Warns of Possible Uncrustables Shortage, Sparking Minor Panic",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Gambians Vote by Dropping Glass Marbles Into Metal Drums",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "African Wild Dog Brothers Recorded Walking Over 4,000km Across the Continent",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Le Pen and Meloni Plan Surprise Meeting Amid Europe's Rightward Tilt",
         "gist": ""
       }
     ]
