@@ -1,100 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Spain's Far Right Wins Path to Power as Sánchez Falls",
-        "gist": "Spain's conservative People's Party and the populist Vox party won a parliamentary majority, with 184 of 350 seats on turnout above 79%, ousting Socialist PM Pedro Sánchez after eight years. Vox leade"
-      },
-      {
-        "section": "World",
-        "headline": "Houthis Push Toward Aden, Threatening to Choke Another Shipping Chokepoint",
-        "gist": "Houthi forces have swept down Yemen's western coast and are now a few dozen kilometers from Aden, the government's provisional capital, backed by Saudi airstrikes against their positions. Yemeni offic"
-      },
-      {
-        "section": "World",
-        "headline": "Huang Heads to Capitol Hill for Closed-Door and Public Grillings",
-        "gist": "Jensen Huang testifies before three House committees behind closed doors starting tomorrow and faces an open Senate Banking Committee hearing Thursday, as scrutiny intensifies over how Nvidia's advanc"
-      },
-      {
-        "section": "World",
-        "headline": "US Tariff Push on China, EU and Allies Risks Rattling Trade Truce",
-        "gist": "USTR Jamieson Greer's investigation into industrial subsidies in China, the EU and large Asian exporters concluded they created excess capacity that floods global markets with cheap goods, paving the "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Markets Extend Rebound as Big Tech Clings to Gains",
-        "gist": "US futures pointed higher Monday — Nasdaq 100 up 2.6%, S&P 500 up 1.6% — extending Friday's bounce after a month that wiped out the Nasdaq's entire 2026 gains before partly clawing them back. Asian te"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Trump-Linked Crypto Token $WLFI Craters After Binance Pulls Futures Contracts",
-        "gist": "$WLFI, the cryptocurrency tied to World Liberty Financial — a venture run by Trump's sons and his envoy's son — lost roughly half its value over the weekend, trading near a penny, after Binance closed"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Michael Dell Says 90% of Trump Account Donations Sit Unclaimed",
-        "gist": "Michael and Susan Dell, who donated $6.25bn in S&P 500-tracking stock to 25 million children in lower-income ZIP codes under the new Trump Accounts program, say 90% of those accounts remain unclaimed "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "SpaceX-Tesla Merger Talks Advance Toward Year-End Deal",
-        "gist": "Elon Musk's SpaceX and Tesla are reportedly closing in on an all-stock combination that could be announced before year-end, according to the Wall Street Journal, in what would be the largest corporate"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Nvidia Halts Chip Shipments to Four Southeast Asian Countries",
-        "gist": "Nvidia has ordered manufacturing partners to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia as Washington tightens efforts to keep advanced chips from reaching China via inte"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Nemotron Image Generator and a Wave of New Open-Weights Models",
-        "gist": "Nvidia released Nemotron-Labs-Image, a 30-billion-parameter image generator that produces pictures one visual token at a time while activating only 3 billion parameters per step, along with its tokeni"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Google Accounts Getting Auto-Banned Over Gemini Subscription Fraud Signals",
-        "gist": "A user's Google account was disabled and flagged for deletion not because of normal use of Google's Antigravity coding tool, but because activating a gifted Gemini trial on a dormant account tripped G"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Amazon Reportedly Held Talks to Buy Substack",
-        "gist": "Microsoft held preliminary talks about acquiring newsletter platform Substack to bolster LinkedIn, according to the Wall Street Journal, signaling continued consolidation interest in independent media"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "SAP-Style AI Disruption Fears Spread to Law Firms and Dealmaking",
-        "gist": "Private equity investors are increasingly demanding that US law firms commit to adapting billing and staffing models before AI upends legal work, a concern that is now delaying new buyout deals. The f"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Pakistani Astronaut Returns From Chinese Space Station as First Foreign National Ever Hosted",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Unitree Humanoid Robot Shares Jump 400% on Trading Debut",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Trump to Have SEC Make 'Superintelligence' an Official, Mandatory Term",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Finance Bro Secretly Records First Dates, Feeds Transcripts to Claude for 'Post-Date Intelligence Reports'",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Norse Atlantic Airways Suspends Flights, Strands Holiday Travelers in Last-Ditch Bankruptcy Bid",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-01",
     "items": [
       {
@@ -610,6 +515,96 @@
       {
         "section": "Interesting",
         "headline": "Le Pen and Meloni Plan Surprise Meeting Amid Europe's Rightward Tilt",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Tesla-SpaceX Merger Talks Collapse",
+        "gist": "Tesla disclosed in an SEC filing that it has abandoned merger talks with Elon Musk's SpaceX, saying the two sides could not agree on terms, including valuation. Tesla's special committee overseeing th"
+      },
+      {
+        "section": "World",
+        "headline": "Eisenkot Clears Key Hurdle to Replace Netanyahu",
+        "gist": "Gadi Eisenkot told Israel's president he has struck a coalition deal, setting up a confidence vote in the Knesset in the coming week that could make him prime minister within days. The exact makeup of"
+      },
+      {
+        "section": "World",
+        "headline": "Nvidia's Governance Crisis Deepens With New Disclosures",
+        "gist": "Nvidia shares fell further after the company disclosed it is also investigating former sales chief Jay Puri over an alleged relationship with a Super Micro executive, and is re-examining certain Taiwa"
+      },
+      {
+        "section": "World",
+        "headline": "Schumer to Retire, Capping Legacy on CHIPS Act and ACA Defense",
+        "gist": "Senator Chuck Schumer announced he won't seek re-election in 2028, ending a congressional career dating to 1980, after beating back a leadership challenge from Senator Chris Van Hollen. His legislativ"
+      },
+      {
+        "section": "World",
+        "headline": "Eisenkot Government Push Comes as Ukraine's Cities Take Brunt of Russian Strikes",
+        "gist": "Russia has shifted its war strategy toward pounding Ukrainian cities and infrastructure — power plants, ports, steel plants, grain silos — after its battlefield advances slowed to roughly 50 square ki"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Wall Street Exchanges Launch Near-24-Hour Trading",
+        "gist": "The NYSE and Nasdaq began offering 23-hour trading, five days a week, starting Sunday night in New York, aiming to capture volume from Asia-based and crypto-hours traders and claw back share from off-"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Blue Origin Raises Over $10bn at ~$140bn Valuation",
+        "gist": "Jeff Bezos' rocket company closed its first outside-investor funding round, raising more than $10 billion from Bezos himself, Coatue, Amazon, Goldman Sachs, JPMorgan, Nvidia and OpenAI, valuing Blue O"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Fed Expected to Raise Rates Wednesday Despite Weak Jobs Data",
+        "gist": "The Federal Reserve holds its final rate-setting meeting of the year on Wednesday, with an FT poll showing 84% of economists expecting a quarter-point hike to a 4-4.25% target range to combat inflatio"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Anthropic and OpenAI Race to Harden Encryption, Restrict Research Access",
+        "gist": "Anthropic and OpenAI said they are accelerating development of cryptography able to withstand AI-driven attacks to the first half of 2027, from a prior timeline of “several years out,” and are restric"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Trump Administration Quietly Used TikTok Settlement Money for Ballroom, Arch Projects",
+        "gist": "The Justice Department secretly funneled a $300 million TikTok privacy-lawsuit settlement into a National Park Service donations account used to pay for President Trump's Washington makeover projects,"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Ford Overhauls Quality Control After Costly Recalls",
+        "gist": "Ford is deploying AI-powered cameras that snap millions of images daily on its production lines, along with extreme stress-testing of engines and transmissions, after a botched 2023 Super Duty pickup "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Wing Expands Drone Food Delivery With DoorDash to More U.S. Cities",
+        "gist": "Alphabet's drone-delivery unit Wing is expanding its DoorDash partnership to Houston, Detroit, Philadelphia, Cincinnati, Orlando and Phoenix next year, with deliveries of coffee, eggs or condiments po"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Tiger Escapes Indian Zoo; Forest Keepers Lure It Back With Live Goats and Blood",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Jackie Kennedy Secretly Kept Buying French Couture in the White House While Publicly Denying It",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Gambia's Marble-and-Drum Voting System May Have Just Held Its Last Election",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Nobel Peace Prize Committee Chair Ousted for First Time Ever, Fueling Independence Concerns",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "California Couple Let Google's Gemini Plan Their Wedding, Including Squishmallow Officiants",
         "gist": ""
       }
     ]
