@@ -1,95 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Warren Buffett Dies at 96",
-        "gist": "Warren Buffett, who turned a struggling Berkshire Hathaway textile mill into a $1.2tn conglomerate over seven decades, died Tuesday. He retired as CEO last year, handing the reins to Greg Abel, with B"
-      },
-      {
-        "section": "World",
-        "headline": "Huang's Closed-Door Testimony Draws Bipartisan Fire",
-        "gist": "After a marathon closed-door House hearing, lawmakers from both parties said Jensen Huang gave evasive \"I don't know\" answers about whether Nvidia chips or confidential information reached China via A"
-      },
-      {
-        "section": "World",
-        "headline": "Eisenkot Nears Deal to Oust Netanyahu",
-        "gist": "Centrist opposition leader Gadi Eisenkot said he has struck coalition agreements with his main political allies, putting him on the cusp of replacing Benjamin Netanyahu as Israeli prime minister after"
-      },
-      {
-        "section": "World",
-        "headline": "The 'Bukeleization' of the Americas Spreads to Haiti",
-        "gist": "El Salvador's authoritarian president Nayib Bukele has sent 2,500 troops into Haiti after four Salvadoran peacekeepers were ambushed, winning cheering crowds even as human-rights groups question accou"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Tech Stocks Swing as Huang Testimony Rattles Investors",
-        "gist": "US futures fell as investors digested Huang's admission that Nvidia chips were smuggled into China, a day after tech stocks had rallied — the Nasdaq 100 closed 1.7% higher Tuesday and South Korea's KO"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Trump's Russian Diesel Deal Collapses",
-        "gist": "President Trump's plan to ease a domestic fuel-price crisis by importing previously sanctioned Russian diesel has fallen apart, with the last tanker in a planned fleet turning away from the American c"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Weil Gotshal's Collapse Lays Bare Big Law's New Order",
-        "gist": "A Financial Times investigation into the November collapse of Weil Gotshal, once among Wall Street's most prestigious law firms, found that a handful of partner departures was enough to topple a 1,200"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Ford to Shutter German Factory, Ending EV Gamble",
-        "gist": "Ford will stop making vehicles at its century-old Cologne, Germany plant from mid-2028, writing off a $2bn investment made just three years ago to retool the factory for EV production. About 2,300 job"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Nvidia's Board Faces Its Own Reckoning",
-        "gist": "Scrutiny is starting to shift from Jensen Huang to Nvidia's board, which fired him for conduct violations and then reinstated him six days later citing an administration all-clear on national security"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Anthropic Finds Cracks in Quantum-Proof Encryption",
-        "gist": "Anthropic researchers identified weaknesses in \"post-quantum cryptography,\" the encryption schemes designed to withstand future quantum computers, prompting social-media rumors (amplified by Elon Musk"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "OpenAI Lays Out an AI 'Empowerment' Manifesto as Anthropic Pushes for Speed Limits",
-        "gist": "OpenAI published a philosophy statement arguing AI development should prioritize human empowerment and control, proposing capability thresholds that would require safety proof before more powerful mod"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Humanoid Robot Costs Have Collapsed 75% in Two Years",
-        "gist": "The average cost of Chinese manufacturer Unitree's humanoid robots fell from roughly $82,600 in 2023 to about $25,000 in 2025, a drop analysts say could upend service-sector economics much as mechaniz"
-      },
-      {
-        "section": "Interesting",
-        "headline": "MLB Owners Lock Out Players for First Time in Decades Over Salary-Cap Push",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Pantone Names 'Aqua Splash' Its 2027 Color of the Year",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Bitcoin Investor's Caribbean Enclave to Get Its Own Court System and Tax Exemption",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Parents in Eight States Sue Google Over 'Dangerous' AI Tools Forced Into Schools",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "New Mothers Report Better Mental Health Despite Losing an Hour of Sleep a Night, Study Finds",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-03",
     "items": [
       {
@@ -615,6 +525,106 @@
       {
         "section": "Interesting",
         "headline": "Australian Accountant Arrested, Accused of Spying for Chinese Intelligence",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Megaspeed Executive Charged in Nvidia Chip-Smuggling Case as Spy Ties Widen",
+        "gist": "Federal prosecutors in New York charged Chinese executive Shuwei \"Sam\" Shao with illegally diverting Nvidia chips to China via Megaspeed, the Singaporean data-center firm at the heart of the Jensen Hu"
+      },
+      {
+        "section": "World",
+        "headline": "Trump Pressures Fed Ahead of Expected Rate Hike",
+        "gist": "President Trump, through aide Natalie Harp, emailed Federal Reserve governors over the weekend urging a rate cut, breaking with the norm of presidential non-interference just before today's widely exp"
+      },
+      {
+        "section": "World",
+        "headline": "AfD Takes Power in German State, First Since Nazi Era",
+        "gist": "Ulrich Siegmund was sworn in as state premier of Saxony-Anhalt, making the Alternative for Germany the first far-right party to govern a German state since 1945. He won a second-round vote 44-83 after"
+      },
+      {
+        "section": "World",
+        "headline": "Houthis Strike Riyadh Skyscraper Again, Injuring 13",
+        "gist": "Iran-backed Houthi rebels struck Kingdom Tower, a landmark skyscraper in Riyadh, injuring at least 13 people in the latest of a series of attacks on prominent buildings in the Saudi capital. A Houthi "
+      },
+      {
+        "section": "World",
+        "headline": "AOC Opts for Senate Run, Scrambling 2028 Democratic Field",
+        "gist": "Alexandria Ocasio-Cortez announced she will run for Chuck Schumer's open Senate seat in 2028 rather than mount a presidential campaign, instantly making her the favorite for the seat. Her decision lea"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Blue Origin-Style Defense Boom: Military-Tech Startup Amca Raises $960M",
+        "gist": "Amca, a startup fixing bottlenecks in the aerospace and defense supply chain, raised $960 million — $660 million in equity led by Andreessen Horowitz plus $300 million in debt from JPMorgan and Erebor"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Trump Media's $2.5bn Bitcoin Bet Craters as Crypto Slides",
+        "gist": "Trump Media & Technology Group's bitcoin strategy is unraveling as prices hit multiyear lows ahead of its planned merger with a nuclear fusion startup. TMTG borrowed $450 million last month to pay off"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Samsung's Record $14.5bn Buy of Data-Center Cooling Firm Modexus",
+        "gist": "Samsung Electronics agreed to acquire Modexus Solutions, a U.S. maker of server cooling systems, for $14.5 billion — a roughly 87% premium to Friday's close and Samsung's largest-ever acquisition. The"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Credit Raters Wade Deeper Into AI Debt as Worries Mount",
+        "gist": "Rating agencies — not just Moody's, S&P and Fitch but challengers like KBRA, Morningstar DBRS and Mexico's HR Ratings — are increasingly blessing billions in AI-linked debt, including a new $44 billio"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "US Trade Deficit Widens to $120bn as AI Chip Imports Surge",
+        "gist": "The U.S. trade deficit jumped 15% to $120.3 billion in October, the second-largest monthly shortfall since Trump's April 2025 tariffs, partly driven by AI companies importing chips and components. The"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Microsoft's Brad Smith: AI Is 'Slipping Beyond Our Control,' Urges Laws Now",
+        "gist": "Microsoft president Brad Smith warned that AI is advancing faster than society's ability to keep the public safe, calling on Congress to quickly pass sweeping safety legislation. He proposed confining"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Google Ships Nano Banana 3, a Precision Image-Editing Model",
+        "gist": "Google released Nano Banana 3, an image-generation model built for granular editing: it can isolate single objects, split a flat image into editable layers, create transparent backgrounds, and upscale"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "OpenAI's Cash Crunch Looms as Nvidia Backing Grows Uncertain",
+        "gist": "OpenAI's slide from clear AI leader to also-ran is colliding with tighter venture capital and doubts over its planned IPO. The company burned roughly $45 billion this year against $750 billion in tota"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "SpaceX Set to Outspend Microsoft and Meta on AI Infrastructure in 2027",
+        "gist": "SpaceX's AI-related capital spending is forecast to triple to more than $300 billion next year, putting it ahead of Microsoft and Meta and roughly on par with Amazon, according to analyst estimates. T"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Senator Asked Jensen Huang's General Counsel to Explain Who's Lying — Him or His Boss",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "SpaceX's Memphis AI Data Center Creates Pollution Plume Visible From Space",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "$135 Million Dana Point Mansion Comes With a Moat and a 1,000-Square-Foot Closet",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Squirrels Suspected of Stealing Lightbulbs From Canadian Christmas Festival, Plunging It Into Darkness",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "St. Barts Yacht Charters Now Cost More Than $3 Million a Week, Pricing Out Celebrities",
         "gist": ""
       }
     ]
