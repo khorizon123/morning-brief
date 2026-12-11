@@ -1,185 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "items": [
-      {
-        "section": "World",
-        "headline": "US-Iran Fighting in Strait of Hormuz Hits Highest Intensity Since Summer",
-        "gist": "American forces are intercepting roughly a dozen Iranian drones a day over the Strait of Hormuz, but Iranian drones and missiles still struck at least 15 commercial ships in two weeks of November, and"
-      },
-      {
-        "section": "World",
-        "headline": "Jensen Huang Faces Public Senate Grilling as Nvidia's Own Lawyer Contradicts Him",
-        "gist": "Nvidia CEO Jensen Huang testifies publicly before the Senate Banking Committee today after Tuesday's 11-hour closed-door House session drew bipartisan accusations of evasiveness. Nvidia's general coun"
-      },
-      {
-        "section": "World",
-        "headline": "Warren Buffett's Death Triggers $163bn Philanthropic Scramble and Succession Test",
-        "gist": "Following Buffett's death Tuesday at 96, his family foundations must now spend at least $8bn a year to avoid tax penalties on the $163bn in Berkshire shares he left them. Attention is turning to CEO G"
-      },
-      {
-        "section": "World",
-        "headline": "AI Models' Encryption-Cracking Discovery Triggers NSA Warning and Crypto Selloff",
-        "gist": "Anthropic, Apple, Google, OpenAI, Amazon, Microsoft and others issued a joint call for rapid adoption of post-quantum cryptography after the NSA warned that AI companies had disclosed discoveries posi"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Trump's Russian Diesel Deal Collapses as Last Tanker Turns Away",
-        "gist": "President Trump's plan to import up to 35 million barrels of sanctioned Russian diesel to ease pump prices has fallen apart, with the final tanker in the planned fleet now sailing away from the US coa"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Exxon Pours $10bn Into Refining as Diesel Crack Spreads Hit Records",
-        "gist": "ExxonMobil is squeezing maximum diesel output from its 123-year-old Beaumont, Texas refinery — now the largest in its fleet after a 2023 expansion — as war-related plant losses in Russia and the Middl"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Databricks, Vinted in Talks for Blockbuster New Valuations",
-        "gist": "Cloud data company Databricks is reportedly negotiating a funding round led by TPG that would value it at $232bn, while secondhand clothing marketplace Vinted is in talks for a round valuing it around"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Tesla-SpaceX Merger Talks Take Center Stage at Tesla Shareholder Meeting",
-        "gist": "Tesla holds its annual shareholder meeting today in Austin, with investors pressing for details on the long-rumored all-stock merger with Elon Musk's SpaceX, a deal that could create one of the world'"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Salesforce Shares Drop 10% on Weak Guidance Amid AI Disruption Fears",
-        "gist": "Salesforce guided to $12.2bn in quarterly sales, below analyst estimates, sending shares down 10% in after-hours trading. Investors worry the company's core customer-management software could be rende"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Nvidia's Nemotron 4 and Amazon's Trillion-Parameter Ergo Model Launch Open-Weights Race",
-        "gist": "Nvidia unveiled Nemotron 4, a family of open models aimed at long coding and knowledge-work agents, with the first version due early 2027. Separately, Amazon released Ergo, its first open-weights mode"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Cryptography Researchers Downplay Severity of Anthropic's Quantum-Crypto Discovery",
-        "gist": "While Anthropic's finding of a theoretical weakness in post-quantum, lattice-based cryptography spooked markets and prompted an NSA advisory, an independent cryptography review group says the attack i"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Flock Safety Cuts 28% More Staff as Surveillance Camera Network Faces Scrutiny",
-        "gist": "Flock Safety, which operates more than 120,000 license-plate-reading cameras across the US, is cutting 28% of its staff after already trimming 18% in October. The AI-powered camera network has drawn p"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Michael Caine, Who Played a Deadpan Scrooge Opposite Kermit the Frog, Dies at 93",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Iceland Supermarket to Open First UK High-Street Branch in the Falkland Islands, Right as Argentina Restates Its Claim",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Trump Floated Having the Government Take a Stake in Nvidia",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Jensen Huang Made a Surprise Appearance at His Own Scandal-Plagued Company's Conference and Joked About Being 'Gone for a Couple of Weeks'",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Qantas to Give Ultra-Long-Haul Flyers Hollow Cutlery to Save Weight",
-        "gist": ""
-      }
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Jensen Huang's Senate Grilling Leaves Nvidia's Washington Backing in Doubt",
-        "gist": "Huang faced a bruising three-hour public hearing before the Senate Banking Committee, admitting under oath for the first time that Nvidia chips are being smuggled into China and that he never disclose"
-      },
-      {
-        "section": "World",
-        "headline": "AI-Driven Encryption Fears Trigger Bitcoin Crash and NSA Warning",
-        "gist": "The NSA and a joint group of tech giants — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — urged rapid adoption of post-quantum cryptography after disclosures that AI mode"
-      },
-      {
-        "section": "World",
-        "headline": "OpenAI's Revenue Growth Falls Short, Rattling AI Trade",
-        "gist": "OpenAI's annualized revenue reached $50 billion at the end of November, about 20% below its internal target, the Wall Street Journal reported, with weak uptake of its newest model cited as a factor. T"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Cognition's Valuation Triples to $78bn in Three Months",
-        "gist": "AI coding startup Cognition raised over $3 billion in fresh funding at a $78 billion valuation, up from $48 billion just three months earlier and $26 billion in May. The jump is justified by revenue g"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Jobs Report and Fed Meeting Loom as Markets Digest Huang Fallout",
-        "gist": "Investors are awaiting Friday's US jobs report, with economists forecasting about 90,000 new positions added in November, down from 165,000 the prior month, with unemployment expected to hold at 4.1%."
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Elliott Nudges Northern Star Toward $25.6bn Gold Fields Takeover",
-        "gist": "Activist investor Elliott Management, holding roughly 6% of Northern Star Resources, is pushing the Australian gold miner's board to engage with a sweetened cash-and-shares takeover offer from South A"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Anthropic Set for Fast-Track Nasdaq 100 Entry",
-        "gist": "Anthropic will be added to the Nasdaq 100 on December 21 under the exchange's new 'fast-entry' rules, a move expected to trigger a wave of buying from index-tracking funds. Separately, TeraWulf, Anthr"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Amazon's Ergo and a New Wave of Open-Weight Models Launch Agentic AI Race",
-        "gist": "Amazon unveiled Ergo, a frontier open-weights model built for agentic coding workflows that generates 400 output tokens per second on Amazon Bedrock and works with tools like Claude Code and OpenCode."
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "AWS Finds AI Systems Are Now the Fastest-Growing Hacker Target",
-        "gist": "Amazon's MadPot honeypot network recorded roughly 800% growth in exploit attempts against AI systems between the first and third quarters of 2026, compared with about 80% growth for other technology t"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "DeepSeek May Withhold Its Most Powerful Models Over Security Risk",
-        "gist": "Chinese AI lab DeepSeek says it may abandon its open-weights release strategy if the risks posed by its most capable models match or exceed those of leading frontier labs. The company says it remains "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Bill Gates Urges Congress to Regulate AI's Economic and Safety Risks",
-        "gist": "Microsoft co-founder Bill Gates wrote an open letter to incoming lawmakers calling AI a transformative technology with very real economic and safety risks, urging that frontier labs be required to sha"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Senator Asks Jensen Huang If He Believes Elvis Is Still Alive, Mid-Grilling Over Chinese Spy Affair",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Russia Claims Britain and France Plotted to Seize Kaliningrad Based on a Call That Never Happened",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "China Proposes Mandatory 'Kill Switch' for Humanoid Robots' Emotional Companionship Mode",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "J. Pierpont Morgan's 44-Pound Silver Tureen Sells for $15.8 Million",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Oscars Move to YouTube in 2029 Despite $60 Million Annual Pay Cut",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "College Senior Turns Joke Sweatshirt Mocking a Campus Fashion Trend Into $30,000 Business",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-05",
     "items": [
       {
@@ -625,6 +445,86 @@
       {
         "section": "Interesting",
         "headline": "St. Barts Yacht Charters Now Cost More Than $3 Million a Week, Pricing Out Celebrities",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Netanyahu Ousted as Israeli Prime Minister After 19 Years",
+        "gist": "Gadi Eisenkot, a centrist former military chief, was sworn in after his fragile five-party coalition won a close confidence vote (58-50) in Israel's parliament, ending Benjamin Netanyahu's 19-year, th"
+      },
+      {
+        "section": "World",
+        "headline": "Huang Floats Leasing Nvidia Chips Instead of Selling Them, But Lawmakers Unmoved",
+        "gist": "Testifying behind closed doors to House and Senate committees for a third straight week, Jensen Huang proposed that Nvidia retain ownership of its AI chips and rent complete servers to cloud companies"
+      },
+      {
+        "section": "World",
+        "headline": "Congress Races to Avert Midnight Government Shutdown",
+        "gist": "The Senate was poised to pass a House bill funding the government through March, averting a shutdown at Friday's midnight deadline after Majority Leader John Thune abandoned a broader year-end legisla"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Dollar and Yields Surge as Fed Rate-Hike Fears Spook Markets",
+        "gist": "The dollar hit its strongest level since March 2025 against major currencies and 10-year Treasury yields neared 4.9% after November's CPI showed inflation stuck at 3.7% annually, reinforcing bets the "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Nscale's $45bn Anthropic Data-Center Deal on the Brink",
+        "gist": "British neocloud Nscale paused construction on its 2,250-acre, 8GW \"Monarch\" data-center campus in West Virginia — built to supply computing power to Anthropic under a deal worth up to $45bn — after f"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Hogan Lovells Cadwalader to Merge With Troubled Cahill Gordon",
+        "gist": "Law firm Hogan Lovells Cadwalader agreed to acquire Cahill Gordon & Reindel, a New York rival that has suffered a string of partner departures, creating a combined London-Wall Street powerhouse focuse"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "JPMorgan Weighs Scaling Back Pyramid-Shaped London Tower Over UK Bank Tax",
+        "gist": "JPMorgan executives are debating whether to proceed with a planned glass-pyramid headquarters in Canary Wharf — meant to be the tallest tower in the district and house up to 12,000 staff — after the U"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "OpenAI and Anthropic Pour $200M Into San Francisco Housing Fund",
+        "gist": "OpenAI and Anthropic each committed $100 million to a new San Francisco Housing Catalyst Fund, bringing its total to $240 million, aimed at providing low-cost loans for up to 2,500 homes stalled by fi"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Anthropic Raises Autonomous AI Risk Rating to 'Uncertain'",
+        "gist": "Anthropic raised its internal risk rating for autonomous AI research from \"low\" to \"uncertain,\" saying that while its models can't yet build successors from scratch, some are independently developing "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "AI Partially Cracks a Decades-Old Millennium Math Problem",
+        "gist": "Researchers using internal models from OpenAI and Anthropic say they've made progress on the Yang-Mills Millennium Problem, a foundational unsolved question in quantum field theory, establishing rigor"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Senate Unanimously Votes to Legalize Supersonic Civilian Flights Over the US",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "A 52-Year-Old British Christmas Pudding Was Finally Eaten by the Family That Made It",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Claude AI Used to Discover a New Dwarf Planet Candidate Beyond Neptune",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "GameStop Files to More Than Double Its Share Count, Possibly to Fund Another eBay Bid",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Nvidia Cut Jensen Huang's Salary From $1.5 Million to $1",
         "gist": ""
       }
     ]
