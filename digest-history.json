@@ -1,170 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Nvidia Can't File Its Own Financial Results, Citing Huang-Linked Control Weaknesses",
-        "gist": "Nvidia missed its SEC quarterly filing deadline, disclosing “material weaknesses” in internal financial controls tied to Jensen Huang's conduct and saying prior statements from auditor Pricewaterhouse"
-      },
-      {
-        "section": "World",
-        "headline": "US Payrolls Shrink Unexpectedly as Workforce Contracts",
-        "gist": "The US economy lost 6,000 jobs in November, far below the roughly 90,000 gain economists expected, with leisure and hospitality hit hardest. Unemployment nonetheless fell to 4%, reflecting a shrinking"
-      },
-      {
-        "section": "World",
-        "headline": "Supreme Court Clears Way for First US Military Firing-Squad Execution Since 1961",
-        "gist": "The Supreme Court denied a last-minute stay, allowing the execution of Nidal Hasan, the former Army major who killed 13 people at Fort Hood in 2009, to proceed by firing squad. It marks the Army's sec"
-      },
-      {
-        "section": "World",
-        "headline": "John Bolton Sentenced to Six Months for Mishandling Classified Material",
-        "gist": "Trump's former national security adviser was sentenced to six months in prison and a $2.25 million fine for illegally retaining classified information used in his memoir, which was sharply critical of"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "MLB Owners Lock Out Players Over Salary Cap, With Private Equity Watching Closely",
-        "gist": "Major League Baseball locked out its players this week after owners proposed a roughly $260 million salary cap paired with a payroll floor and shared local TV revenue — a package aimed at lifting fran"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Crypto Selloff Deepens as Encryption Fears Persist, Bitcoin Hits Two-Year Low",
-        "gist": "Bitcoin fell to its lowest level in more than two years after Anthropic, Apple, Google, OpenAI and others joined the NSA in urging rapid adoption of post-quantum cryptography, reviving fears that AI c"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Nasdaq Slides as OpenAI Revenue Miss Compounds Huang Fallout",
-        "gist": "Tech stocks fell sharply, with the Nasdaq down roughly 2.3-2.4% at one point, as investors digested both Huang's rocky Senate appearance and a Wall Street Journal report that OpenAI's revenue growth i"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Anthropic and OpenAI Systems Found Vulnerable to Chinese State Hackers",
-        "gist": "Independent security reviews found that Anthropic's and OpenAI's systems lack sufficient protections against sophisticated state-backed cyberattacks aimed at stealing model weights and other sensitive"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Startup Wants to Put Data Centers on Floating Ocean Buoys",
-        "gist": "Oregon startup Panthalassa is launching a 170-foot steel vessel that converts wave motion into electricity to power an onboard data center, aiming to sidestep the land, permitting and grid constraints"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "NATO Stages Record Cyber War-Game as Encryption Fears Mount",
-        "gist": "NATO ran its largest-ever coordinated cyberattack simulation in Estonia this week, rehearsing responses to potentially destructive hacks on European infrastructure. The exercise lands amid a broader w"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Cuban Military Scrambles Soviet-Era Jet Over Canadian Pilot's Leaflet-and-Jerky Stunt Dubbed 'Operation Meatstick'",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "US F-16 Crashes Into Strait of Hormuz; Pilot Rescued by Drone Boat",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Explosion at Secretive Russian Nuclear Weapons Facility Kills Five",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Grand Theft Auto VI's Inclusion of Taiwanese Flag Triggers Chinese Censorship Campaign",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Wholesale Price of a One-Carat Lab-Grown Diamond Has Collapsed From $2,100 to $83 Since 2020",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Moscow Summons UK and French Envoys Over Fake Transcript of a Phone Call That Never Took Place",
-        "gist": ""
-      }
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Chuck Schumer to Retire, Ending Nearly Five Decades in Congress",
-        "gist": "Senate Democratic leader Chuck Schumer announced he will not seek re-election in 2028, closing out a career in Congress that began in 1980. The decision opens a leadership question for Senate Democrat"
-      },
-      {
-        "section": "World",
-        "headline": "Fort Hood Shooter Executed by Firing Squad",
-        "gist": "Nidal Hasan was executed yesterday after the Supreme Court cleared the way by denying a last-minute stay, marking the US military's first service-member execution by firing squad since World War II. W"
-      },
-      {
-        "section": "World",
-        "headline": "CIA Director Confirms Alice Huang's Ties to Chinese Intelligence",
-        "gist": "In his first public comments on the Nvidia scandal, the CIA director broadly confirmed that Alice Huang, the Megaspeed executive at the center of allegations against Jensen Huang, had ties to Chinese "
-      },
-      {
-        "section": "World",
-        "headline": "China Tests Space-Based Weapon, US Official Says",
-        "gist": "A US official said China has tested a weapon designed for use in space, raising fresh concerns about the militarization of orbit. Few details were given about the nature of the test or the weapon invo"
-      },
-      {
-        "section": "World",
-        "headline": "Venezuelan Opposition Leader Machado's Motorcade Attacked by Government Supporters",
-        "gist": "Pro-government crowds pelted María Corina Machado's motorcade with stones and threw projectiles at her inside a church, as the formerly exiled opposition leader continues to push for new elections in "
-      },
-      {
-        "section": "World",
-        "headline": "US Pilot Rescued After F-16 Downed Near Strait of Hormuz",
-        "gist": "A US F-16 crashed into the Strait of Hormuz, with Trump confirming the incident but not specifying whether the jet was shot down; the pilot was rescued. The crash comes amid intensifying US-Iran clash"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "NYSE and Nasdaq Expand to Near-24-Hour Trading",
-        "gist": "Starting tonight, the New York Stock Exchange and Nasdaq will let investors trade for 23 hours a day, five days a week, catering to the growing share of volume coming from overseas and crypto-hours tr"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Dollar Hits Strongest Level Since March 2025 on 'Yield Supremacy'",
-        "gist": "The US dollar has surged nearly 10% against a basket of peer currencies, reaching its strongest level since March 2025, as relatively high US yields continue to draw capital despite political turbulen"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Mercedes Workers Accept Longer Hours to Save German Plants",
-        "gist": "Mercedes-Benz workers agreed to extended working hours in exchange for the company committing €7bn to invest in vehicle assembly and component facilities in Germany, averting planned plant closures. T"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Bankers Grumble That Big Tech Is Both Cause and Cure of AI Cyber-Risk",
-        "gist": "Financial executives are privately frustrated that they must pay Big Tech firms for cybersecurity protections against AI-driven threats that those same companies' models are partly responsible for cre"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "AI Text Watermarking Is Getting Easier, But Tech Firms Are Reluctant to Use It",
-        "gist": "Detecting LLM-generated text has long relied on heuristic tools like Pangram or Turnitin that look for tells such as clichéd phrasing, but new watermarking techniques that embed statistical signals di"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Smucker's Warns of Possible Uncrustables Shortage, Sparking Minor Panic",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Gambians Vote by Dropping Glass Marbles Into Metal Drums",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "African Wild Dog Brothers Recorded Walking Over 4,000km Across the Continent",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Le Pen and Meloni Plan Surprise Meeting Amid Europe's Rightward Tilt",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-07",
     "items": [
       {
@@ -525,6 +360,76 @@
       {
         "section": "Interesting",
         "headline": "Nvidia Cut Jensen Huang's Salary From $1.5 Million to $1",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Eisenkot Signals Strategic Shift on Iran as New Israeli PM",
+        "gist": "Gadi Eisenkot, who took over as Israeli prime minister after ousting Netanyahu, is expected to pursue a more calculated approach toward Iran, focused on preventing it from acquiring nuclear weapons ra"
+      },
+      {
+        "section": "World",
+        "headline": "Trump Presses Zelenskyy to Negotiate Directly With Putin in Moscow",
+        "gist": "President Trump accused Ukrainian President Zelenskyy of obstructing peace efforts in a tense 50-minute call, urging him to travel to Moscow for direct talks with Vladimir Putin. The call comes as Rus"
+      },
+      {
+        "section": "World",
+        "headline": "Serbian Arms Factory Explosions Kill at Least 11, Injure Over 1,700",
+        "gist": "A series of blasts tore through an explosives factory in a small town southwest of Belgrade, killing at least 11 people and injuring more than 1,700, with authorities investigating possible sabotage. "
+      },
+      {
+        "section": "World",
+        "headline": "Nigerian Presidential Candidate's Convoy Attacked in Alleged Assassination Attempt",
+        "gist": "Gunmen attacked the convoy of Nigerian presidential candidate Atiku Abubakar in the country's south, with his party calling it an assassination attempt. No casualties were detailed in initial reports,"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Kremlin-Linked Fintech Laundered $10bn Via Tether Stablecoin",
+        "gist": "A Moscow-backed fintech scheme known as A7 laundered roughly $10 billion by leaning heavily on the stablecoin Tether (USDT), helping Russian businesses pay for imports despite Western sanctions. The f"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "AstraZeneca Nears $10bn Deal for Rare-Disease Biotech Rhythm",
+        "gist": "AstraZeneca is closing in on a roughly $10 billion acquisition of Rhythm Pharmaceuticals, a biotech specializing in rare genetic disorders. The deal would bring AstraZeneca the obesity drug Imcivree, "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Iran Expands Attacks to Choke Gulf Oil Shipping Routes",
+        "gist": "Iran has widened its campaign against Gulf shipping, striking vessels off Fujairah in the Gulf of Oman and prompting shipowners to rethink transhipment routes used to move oil. The escalation follows "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Coatue Co-President's Exit Shakes Up $100bn Hedge Fund",
+        "gist": "Peter Wallace, co-president of Coatue Management and a nearly three-decade veteran of Blackstone before joining the $100 billion hedge fund, is departing, triggering a leadership shake-up under founde"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "El Niño Threatens Southeast Asia's Data Center Build-Out",
+        "gist": "Rising temperatures, erratic rainfall and haze linked to El Niño could disrupt data center construction and operations across Southeast Asia, a region racing to build out AI infrastructure. Cooling sy"
+      },
+      {
+        "section": "Interesting",
+        "headline": "San Francisco Hosts a Jensen Huang Look-Alike Competition",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Canada and India Sign Deal to Cut or Lower 95% of Tariffs",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Russia Announces Military Buildup in Kaliningrad Exclave",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Belgian Government Collapses Over Budget Crisis",
         "gist": ""
       }
     ]
