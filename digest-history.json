@@ -1,105 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Megaspeed Executive Charged in Nvidia Chip-Smuggling Case as Spy Ties Widen",
-        "gist": "Federal prosecutors in New York charged Chinese executive Shuwei \"Sam\" Shao with illegally diverting Nvidia chips to China via Megaspeed, the Singaporean data-center firm at the heart of the Jensen Hu"
-      },
-      {
-        "section": "World",
-        "headline": "Trump Pressures Fed Ahead of Expected Rate Hike",
-        "gist": "President Trump, through aide Natalie Harp, emailed Federal Reserve governors over the weekend urging a rate cut, breaking with the norm of presidential non-interference just before today's widely exp"
-      },
-      {
-        "section": "World",
-        "headline": "AfD Takes Power in German State, First Since Nazi Era",
-        "gist": "Ulrich Siegmund was sworn in as state premier of Saxony-Anhalt, making the Alternative for Germany the first far-right party to govern a German state since 1945. He won a second-round vote 44-83 after"
-      },
-      {
-        "section": "World",
-        "headline": "Houthis Strike Riyadh Skyscraper Again, Injuring 13",
-        "gist": "Iran-backed Houthi rebels struck Kingdom Tower, a landmark skyscraper in Riyadh, injuring at least 13 people in the latest of a series of attacks on prominent buildings in the Saudi capital. A Houthi "
-      },
-      {
-        "section": "World",
-        "headline": "AOC Opts for Senate Run, Scrambling 2028 Democratic Field",
-        "gist": "Alexandria Ocasio-Cortez announced she will run for Chuck Schumer's open Senate seat in 2028 rather than mount a presidential campaign, instantly making her the favorite for the seat. Her decision lea"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Blue Origin-Style Defense Boom: Military-Tech Startup Amca Raises $960M",
-        "gist": "Amca, a startup fixing bottlenecks in the aerospace and defense supply chain, raised $960 million — $660 million in equity led by Andreessen Horowitz plus $300 million in debt from JPMorgan and Erebor"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Trump Media's $2.5bn Bitcoin Bet Craters as Crypto Slides",
-        "gist": "Trump Media & Technology Group's bitcoin strategy is unraveling as prices hit multiyear lows ahead of its planned merger with a nuclear fusion startup. TMTG borrowed $450 million last month to pay off"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Samsung's Record $14.5bn Buy of Data-Center Cooling Firm Modexus",
-        "gist": "Samsung Electronics agreed to acquire Modexus Solutions, a U.S. maker of server cooling systems, for $14.5 billion — a roughly 87% premium to Friday's close and Samsung's largest-ever acquisition. The"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Credit Raters Wade Deeper Into AI Debt as Worries Mount",
-        "gist": "Rating agencies — not just Moody's, S&P and Fitch but challengers like KBRA, Morningstar DBRS and Mexico's HR Ratings — are increasingly blessing billions in AI-linked debt, including a new $44 billio"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "US Trade Deficit Widens to $120bn as AI Chip Imports Surge",
-        "gist": "The U.S. trade deficit jumped 15% to $120.3 billion in October, the second-largest monthly shortfall since Trump's April 2025 tariffs, partly driven by AI companies importing chips and components. The"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Microsoft's Brad Smith: AI Is 'Slipping Beyond Our Control,' Urges Laws Now",
-        "gist": "Microsoft president Brad Smith warned that AI is advancing faster than society's ability to keep the public safe, calling on Congress to quickly pass sweeping safety legislation. He proposed confining"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Google Ships Nano Banana 3, a Precision Image-Editing Model",
-        "gist": "Google released Nano Banana 3, an image-generation model built for granular editing: it can isolate single objects, split a flat image into editable layers, create transparent backgrounds, and upscale"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "OpenAI's Cash Crunch Looms as Nvidia Backing Grows Uncertain",
-        "gist": "OpenAI's slide from clear AI leader to also-ran is colliding with tighter venture capital and doubts over its planned IPO. The company burned roughly $45 billion this year against $750 billion in tota"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "SpaceX Set to Outspend Microsoft and Meta on AI Infrastructure in 2027",
-        "gist": "SpaceX's AI-related capital spending is forecast to triple to more than $300 billion next year, putting it ahead of Microsoft and Meta and roughly on par with Amazon, according to analyst estimates. T"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Senator Asked Jensen Huang's General Counsel to Explain Who's Lying — Him or His Boss",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "SpaceX's Memphis AI Data Center Creates Pollution Plume Visible From Space",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "$135 Million Dana Point Mansion Comes With a Moat and a 1,000-Square-Foot Closet",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Squirrels Suspected of Stealing Lightbulbs From Canadian Christmas Festival, Plunging It Into Darkness",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "St. Barts Yacht Charters Now Cost More Than $3 Million a Week, Pricing Out Celebrities",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-11",
     "items": [
       {
@@ -350,6 +250,96 @@
       {
         "section": "Interesting",
         "headline": "Warren Buffett's Will Leaves $3 Million to His Favorite CNBC Anchor",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Trump Tilts Toward Russia as G20 Summit Ends in Discord",
+        "gist": "At the close of the G20 summit in Doral, Florida, Trump attacked Zelenskyy for losing \"28 per cent\" of Ukraine's territory and said he should step down if it would end the war, while Putin addressed l"
+      },
+      {
+        "section": "World",
+        "headline": "Canada, Mexico and Brazil Form Bloc to Cut US Dependence",
+        "gist": "Leaders of Canada, Mexico and Brazil met on the sidelines of the G20 to launch a trilateral group aimed at deepening trade and security ties and reducing reliance on the United States, which has tarif"
+      },
+      {
+        "section": "World",
+        "headline": "Minnesota Charges Federal Agent With Murder in Nurse's Killing",
+        "gist": "A Minnesota prosecutor charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder for fatally shooting Alex Pretti, an ICU nurse, during a January immigration-crackdown confrontat"
+      },
+      {
+        "section": "World",
+        "headline": "Iran Widens Shipping Attacks, Hits Tanker in Dramatic Strike",
+        "gist": "A missile attack set the tanker Tara Gas ablaze last month as it sailed from Qatar to India, killing one seafarer in one of the most dramatic assaults on commercial shipping since the Iran war began; "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Dow Wipes Out All 2026 Gains as Fed Rate Fears Bite",
+        "gist": "The Dow Jones Industrial Average fell 1.6% and is now down for the year, while the Nasdaq briefly turned negative and the S&P 500 clung to a roughly 1% annual gain. Both major indices have dropped abo"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "AstraZeneca Nears ~$11bn Deal for Rhythm Pharmaceuticals",
+        "gist": "AstraZeneca is closing in on an acquisition of Rhythm Pharmaceuticals valued at up to $11.2 billion, a roughly 48% premium to Rhythm's pre-report market value, to gain a foothold in rare-disease obesi"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "LME Tightens Aluminum Trading Rules Amid Historic Supply Squeeze",
+        "gist": "The London Metal Exchange halved the maximum premium for next-day aluminum delivery over metal delivered a day later, to 0.5% of the previous day's cash price, after the spread between December and Ja"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Banks' Blockbuster 2026 Meets a Wall of New Fears",
+        "gist": "Wall Street giants including Morgan Stanley, Goldman Sachs and JPMorgan posted one of their best years on record in 2026, fueled by trading volatility, M&A fees and mega-listings from SpaceX and Anthr"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Nvidia Stock Halves From October Record on Scandal, AI Doubts",
+        "gist": "Nvidia shares have lost about $2.9 trillion in market value since peaking at $243 in early October, cut in half amid a leadership and national-security scandal — including revelations Jensen Huang adm"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "OpenAI Rushes Out GPT-6.3 Astra to Fix a Flop",
+        "gist": "OpenAI released GPT-6.3 Astra just weeks after its predecessor, GPT-6.2 Astra, failed to win over customers and dragged the company's revenue well below fourth-quarter targets. One executive called th"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "AI Spending Boom Feeds the Inflation It Was Supposed to Fight",
+        "gist": "Fed Chairman Kevin Warsh once argued AI would make the economy more productive and keep rates in check; instead, the race to build data centers and secure chips and power is among the reasons the Fed "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "South Korea's Free 'Modu AI' Goes Live to Counter ChatGPT",
+        "gist": "South Korea's government-backed domestic AI service, built by SK Telecom, KT and Kakao, launched nationwide and free of charge, aiming to wean citizens off foreign chatbots like ChatGPT by positioning"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Trump Considers Bill Pulte, Nicknamed 'Little Trump,' for UN Ambassador",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Guggenheim Abu Dhabi Opens After 20 Years, Part Gothic Cathedral, Part Nuclear Reactor",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Donald Trump's Seized Venezuelan Oil Tankers Are Costing Hundreds of Millions to Maintain",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "A 85-100 Million-Year-Old Dinosaur Fossil Upends the Story of How Birds Got Wings",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "UK's Andy Burnham Warns AI-Assisted Cyberattack Could Block Cash Withdrawals",
         "gist": ""
       }
     ]
