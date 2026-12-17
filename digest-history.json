@@ -343,5 +343,110 @@
         "gist": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Lutnick Faces Senate Grilling Over Chip-Smuggling Failures",
+        "gist": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee today amid reports his department failed to stop Nvidia chips from reaching China via Singapore-based Megaspeed, despite"
+      },
+      {
+        "section": "World",
+        "headline": "Trump Vetoes Second Epstein Transparency Bill",
+        "gist": "President Trump vetoed legislation that would have let Epstein's victims, prosecutors and members of Congress access unredacted files, including FBI records, and sue the Justice Department for noncomp"
+      },
+      {
+        "section": "World",
+        "headline": "Cuba's US-Engineered Collapse Deepens as Washington Becomes Its Lifeline",
+        "gist": "The Trump administration's blockade of Cuba — blocking oil imports and threatening sanctions on trading partners — has produced the island's worst humanitarian crisis in decades, with blackouts, close"
+      },
+      {
+        "section": "World",
+        "headline": "Israeli Strike Kills Four UN Peacekeepers in Syria",
+        "gist": "The Israel Defense Forces said it \"inadvertently\" shelled a UN facility in southern Syria, killing four Nepalese peacekeepers; Israel expressed \"deep regret\" and opened an investigation. Nepal called "
+      },
+      {
+        "section": "World",
+        "headline": "Hamas Reasserts Control Over Gaza as Peace Plan Stalls",
+        "gist": "Despite a Trump-sponsored peace plan calling for Hamas to disarm and cede power, an NYT investigation based on roughly 50 interviews finds Hamas aggressively reasserting authority in Gaza — shaking do"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Altria and Japan Tobacco Raise Bid for Imperial Brands to £28.5bn",
+        "gist": "Altria and Japan Tobacco submitted a third, sweetened all-cash offer of £38 per share for UK-listed Imperial Brands, after two earlier bids (£37.40 and £36.40) were rebuffed without engagement. Under "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Databricks Hits $236bn Valuation in New $4bn Raise",
+        "gist": "Data and AI software firm Databricks raised $4 billion at a $236 billion valuation, up from $190 billion in August, making it worth more than Disney, Dell or Wells Fargo. CEO Ali Ghodsi said the cash "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Anthropic in Talks for $17bn Nvidia Chip Purchase",
+        "gist": "Anthropic is reportedly negotiating a $17 billion deal to buy Nvidia's most advanced chips, the first concrete transaction under a $500 billion infrastructure financing partnership Nvidia struck with "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "US and UK Banks Gain $2.2tn Lending Boost From Capital-Rule Rollback",
+        "gist": "The biggest US and UK banks have expanded lending by $2.2 trillion over the past year after regulators loosened capital requirements, capping a lobbying push against post-financial-crisis rules that i"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Google Pays $1bn to Settle FTC Child-Privacy Complaint, Curbs AI in Schools",
+        "gist": "Google agreed to let students use a version of its search engine without AI features and to pay $1 billion to settle FTC claims that it embedded its Gemini chatbot into search without parental consent"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Nvidia Gave Amazon Up to a Year to Pay as Chip Doubts Mount",
+        "gist": "Nvidia shares have lost roughly $2.9 trillion in market value since an October peak of $243, cut in half amid the chip smuggling scandal and growing skepticism about AI infrastructure spending. Banks "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "AI-Powered Hackers Are \"Just the Prelude,\" Executives Warn",
+        "gist": "NYT interviews with representatives of 21 hacking groups reveal how AI now helps criminals write intrusion code, sift stolen data for valuable information, and draft ransom notes, supercharging attack"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Sergey Brin Emerges as Google's De Facto AI Chief",
+        "gist": "Though he holds no official title, Google co-founder Sergey Brin has quietly become the driving force behind the company's AI strategy, reportedly sometimes making calls without CEO Sundar Pichai's kn"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Chinese Mathematician Claims ChatGPT Model Cracked Cryptography-Underpinning Problem",
+        "gist": "A mathematician at a Chinese university says he used OpenAI's latest model, released last Friday, to help crack a problem underlying modern cryptography, developing the algorithm in just ten hours. He"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Google Settlement Includes AI-Free Search Mode for Kids as States Sue AI Labs Over 'Nuclear Weapon'-Level Risk",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Chinese Bootleggers Travel Village-to-Village by Motorbike Opening Illicit Claude Accounts",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Burnham Plans to Replace BBC License Fee With Mandatory £150 Levy on Nearly Every Household",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "California Police Recover High-Speed-Chase Stash of Stolen Nvidia Chips Worth $200 Million",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Resy Outage Leaves Brooklyn \"Queen\" of Restaurant Bookings Fearing for New York's Dinner Plans",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "UN Likely to Install Caretaker Secretary-General After US, Russia and Britain Veto Each Other's Picks",
+        "gist": ""
+      }
+    ]
   }
 ]
