@@ -1,85 +1,5 @@
 [
   {
-    "date": "2026-12-11",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Netanyahu Ousted as Israeli Prime Minister After 19 Years",
-        "gist": "Gadi Eisenkot, a centrist former military chief, was sworn in after his fragile five-party coalition won a close confidence vote (58-50) in Israel's parliament, ending Benjamin Netanyahu's 19-year, th"
-      },
-      {
-        "section": "World",
-        "headline": "Huang Floats Leasing Nvidia Chips Instead of Selling Them, But Lawmakers Unmoved",
-        "gist": "Testifying behind closed doors to House and Senate committees for a third straight week, Jensen Huang proposed that Nvidia retain ownership of its AI chips and rent complete servers to cloud companies"
-      },
-      {
-        "section": "World",
-        "headline": "Congress Races to Avert Midnight Government Shutdown",
-        "gist": "The Senate was poised to pass a House bill funding the government through March, averting a shutdown at Friday's midnight deadline after Majority Leader John Thune abandoned a broader year-end legisla"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Dollar and Yields Surge as Fed Rate-Hike Fears Spook Markets",
-        "gist": "The dollar hit its strongest level since March 2025 against major currencies and 10-year Treasury yields neared 4.9% after November's CPI showed inflation stuck at 3.7% annually, reinforcing bets the "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Nscale's $45bn Anthropic Data-Center Deal on the Brink",
-        "gist": "British neocloud Nscale paused construction on its 2,250-acre, 8GW \"Monarch\" data-center campus in West Virginia — built to supply computing power to Anthropic under a deal worth up to $45bn — after f"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Hogan Lovells Cadwalader to Merge With Troubled Cahill Gordon",
-        "gist": "Law firm Hogan Lovells Cadwalader agreed to acquire Cahill Gordon & Reindel, a New York rival that has suffered a string of partner departures, creating a combined London-Wall Street powerhouse focuse"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "JPMorgan Weighs Scaling Back Pyramid-Shaped London Tower Over UK Bank Tax",
-        "gist": "JPMorgan executives are debating whether to proceed with a planned glass-pyramid headquarters in Canary Wharf — meant to be the tallest tower in the district and house up to 12,000 staff — after the U"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "OpenAI and Anthropic Pour $200M Into San Francisco Housing Fund",
-        "gist": "OpenAI and Anthropic each committed $100 million to a new San Francisco Housing Catalyst Fund, bringing its total to $240 million, aimed at providing low-cost loans for up to 2,500 homes stalled by fi"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Anthropic Raises Autonomous AI Risk Rating to 'Uncertain'",
-        "gist": "Anthropic raised its internal risk rating for autonomous AI research from \"low\" to \"uncertain,\" saying that while its models can't yet build successors from scratch, some are independently developing "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "AI Partially Cracks a Decades-Old Millennium Math Problem",
-        "gist": "Researchers using internal models from OpenAI and Anthropic say they've made progress on the Yang-Mills Millennium Problem, a foundational unsolved question in quantum field theory, establishing rigor"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Senate Unanimously Votes to Legalize Supersonic Civilian Flights Over the US",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "A 52-Year-Old British Christmas Pudding Was Finally Eaten by the Family That Made It",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Claude AI Used to Discover a New Dwarf Planet Candidate Beyond Neptune",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "GameStop Files to More Than Double Its Share Count, Possibly to Fund Another eBay Bid",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Nvidia Cut Jensen Huang's Salary From $1.5 Million to $1",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-13",
     "items": [
       {
@@ -445,6 +365,96 @@
       {
         "section": "Interesting",
         "headline": "UN Likely to Install Caretaker Secretary-General After US, Russia and Britain Veto Each Other's Picks",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Congress Overrides Trump's Veto for First Time, Forcing Epstein Files Release",
+        "gist": "The House voted 415-5 and the Senate 98-1 to override President Trump's veto of a bill compelling the Justice Department to release more files from the Jeffrey Epstein investigation — the first overri"
+      },
+      {
+        "section": "World",
+        "headline": "Lutnick's Blame-Shifting Nvidia Testimony Triggers Cabinet Civil War",
+        "gist": "Commerce Secretary Howard Lutnick testified for hours before the Senate Banking Committee, blaming Treasury Secretary Scott Bessent and trade representative Jamieson Greer for delays in blacklisting M"
+      },
+      {
+        "section": "World",
+        "headline": "Burnham Moves to Abolish Britain's 700-Year-Old House of Lords",
+        "gist": "UK Prime Minister Andy Burnham unveiled a 10-year plan to scrap the House of Lords — Parliament's unelected upper chamber of roughly 800 members — and replace it with an indirectly elected \"Senate of "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "CoreWeave's Distress Threatens a Fifth of US AI Computing Power",
+        "gist": "CoreWeave, the largest \"neocloud\" supplying computing power to Microsoft, Meta, and OpenAI, has bonds trading at distressed levels, with credit investors pricing in roughly a two-thirds chance of defa"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Bank of Japan Hikes to 31-Year High as Global Rate Divergence Widens",
+        "gist": "The Bank of Japan raised its policy rate to 1.5%, its highest since 1995, marking the formal end of the country's deflationary era, while the European Central Bank raised its rate for a third time thi"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "NYC Passes Landmark Bill Reining In Amazon's Delivery Model",
+        "gist": "The New York City Council passed the Delivery Protection Act, backed by Mayor Zohran Mamdani, which sets new licensing and safety requirements for delivery contractors and limits Amazon's reliance on "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "CMA CGM Plans $1 Billion Port of LA Expansion as Imports Hit Near-Record",
+        "gist": "French shipping giant CMA CGM submitted plans for a $1 billion upgrade to its Fenix Marine terminal at the Port of Los Angeles, adding a fifth berth, five new cranes, and electrified container-handlin"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "TikTok Fined $2 Billion by EU Over 'Addictive Design'",
+        "gist": "EU regulators fined TikTok €1.9 billion ($2 billion) for failing to account for the harmful impact of its addictive design on users, citing infinite scroll, autoplay, and algorithmically personalized "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Sergey Brin Is Quietly Running Google's AI Strategy, Sidelining Pichai",
+        "gist": "Though he holds no official title, Google co-founder Sergey Brin has planted himself near a kitchenette in Mountain View and is making unilateral calls on which AI projects get access to which chips —"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "US Companies File Record Wave of Cyber Insurance Claims",
+        "gist": "Marsh, the world's largest insurance broker, received 141 US cyber insurance claims in a single week — more than ten times its 2025 weekly average — as AI-powered hacking tools fuel a surge in breache"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Warby Parker Launches Google-Powered Smart Glasses as Third Act",
+        "gist": "Warby Parker began shipping its first smart glasses, built with Google and Samsung after more than a decade of on-and-off talks, featuring a 12-megapixel camera, speakers, and access to Google's Gemin"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "FTC and DOJ Warn Silicon Valley Over 'Acquihire' Deal Structures",
+        "gist": "The FTC and Justice Department issued a warning that they will apply tougher antitrust scrutiny to \"acquihire\" deals — transactions where a larger company absorbs a startup's staff and technology with"
+      },
+      {
+        "section": "Interesting",
+        "headline": "California Police Recover $200 Million in Stolen Nvidia Chips From a Hijacked Semitruck",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Elizabeth Holmes Moves to Vacate Her Theranos Fraud Conviction, Citing New Exonerating Evidence",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "SpaceX Hit With First Known Wrongful-Death Lawsuit Over Its Grok Chatbot's Suicide Advice",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "An Autonomous, Empty Tesla Cybercab Crashed Into a Barrier Outside Austin",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Arkansas Suspends Its Chief Justice Amid a Bar-Exam-Rigging Scandal Involving His Son",
         "gist": ""
       }
     ]
