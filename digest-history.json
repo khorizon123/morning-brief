@@ -1,75 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Eisenkot Signals Strategic Shift on Iran as New Israeli PM",
-        "gist": "Gadi Eisenkot, who took over as Israeli prime minister after ousting Netanyahu, is expected to pursue a more calculated approach toward Iran, focused on preventing it from acquiring nuclear weapons ra"
-      },
-      {
-        "section": "World",
-        "headline": "Trump Presses Zelenskyy to Negotiate Directly With Putin in Moscow",
-        "gist": "President Trump accused Ukrainian President Zelenskyy of obstructing peace efforts in a tense 50-minute call, urging him to travel to Moscow for direct talks with Vladimir Putin. The call comes as Rus"
-      },
-      {
-        "section": "World",
-        "headline": "Serbian Arms Factory Explosions Kill at Least 11, Injure Over 1,700",
-        "gist": "A series of blasts tore through an explosives factory in a small town southwest of Belgrade, killing at least 11 people and injuring more than 1,700, with authorities investigating possible sabotage. "
-      },
-      {
-        "section": "World",
-        "headline": "Nigerian Presidential Candidate's Convoy Attacked in Alleged Assassination Attempt",
-        "gist": "Gunmen attacked the convoy of Nigerian presidential candidate Atiku Abubakar in the country's south, with his party calling it an assassination attempt. No casualties were detailed in initial reports,"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Kremlin-Linked Fintech Laundered $10bn Via Tether Stablecoin",
-        "gist": "A Moscow-backed fintech scheme known as A7 laundered roughly $10 billion by leaning heavily on the stablecoin Tether (USDT), helping Russian businesses pay for imports despite Western sanctions. The f"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "AstraZeneca Nears $10bn Deal for Rare-Disease Biotech Rhythm",
-        "gist": "AstraZeneca is closing in on a roughly $10 billion acquisition of Rhythm Pharmaceuticals, a biotech specializing in rare genetic disorders. The deal would bring AstraZeneca the obesity drug Imcivree, "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Iran Expands Attacks to Choke Gulf Oil Shipping Routes",
-        "gist": "Iran has widened its campaign against Gulf shipping, striking vessels off Fujairah in the Gulf of Oman and prompting shipowners to rethink transhipment routes used to move oil. The escalation follows "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Coatue Co-President's Exit Shakes Up $100bn Hedge Fund",
-        "gist": "Peter Wallace, co-president of Coatue Management and a nearly three-decade veteran of Blackstone before joining the $100 billion hedge fund, is departing, triggering a leadership shake-up under founde"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "El Niño Threatens Southeast Asia's Data Center Build-Out",
-        "gist": "Rising temperatures, erratic rainfall and haze linked to El Niño could disrupt data center construction and operations across Southeast Asia, a region racing to build out AI infrastructure. Cooling sy"
-      },
-      {
-        "section": "Interesting",
-        "headline": "San Francisco Hosts a Jensen Huang Look-Alike Competition",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Canada and India Sign Deal to Cut or Lower 95% of Tariffs",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Russia Announces Military Buildup in Kaliningrad Exclave",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Belgian Government Collapses Over Budget Crisis",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-15",
     "items": [
       {
@@ -530,6 +460,56 @@
       {
         "section": "Interesting",
         "headline": "Large Sinkhole Opens in Brooklyn Intersection, Forcing Evacuations",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Iran's Shipping Attacks Push Tankers Toward Indian Ports",
+        "gist": "Shipowners are increasingly rerouting Middle East cargo transfers to Indian ports as Iran escalates strikes on vessels off the Emirati coast, part of its widening campaign against Gulf shipping. The s"
+      },
+      {
+        "section": "World",
+        "headline": "Right-Wing Israelis Rally Against Eisenkot Government",
+        "gist": "Thousands of right-wing Israelis demonstrated in Tel Aviv against the country's new government, responding to a call from former prime minister Benjamin Netanyahu. The protests come as Prime Minister "
+      },
+      {
+        "section": "World",
+        "headline": "US Intelligence Links Russia to Serbian Factory Blasts",
+        "gist": "US intelligence officials are said to have blamed Russia's military spy service, the GRU, for the explosions at Serbia's Prva Iskra arms factory, which have now killed at least 16 people. The attribut"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Diehl Family Joins Bidding War for TK Elevator",
+        "gist": "Germany's Diehl industrialist family has entered the race to acquire TK Elevator, the elevator-making unit being spun out of Thyssenkrupp, joining a field of global private equity firms. The family is"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "UK Pairs With AI Startup Valarian for Battlefield Lessons",
+        "gist": "Britain's Ministry of Defence has agreed to work with AI startup Valarian to extract battlefield lessons from the war in Ukraine, as concerns grow in London over reliance on foreign defense-tech suppl"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "India's Data Centre Boom Hits a Water Wall",
+        "gist": "India's rush to build AI data centers is running into a backlash over water scarcity, as the cooling demands of new facilities collide with already-stressed local supplies. The tension echoes similar "
+      },
+      {
+        "section": "Interesting",
+        "headline": "China Cancels 'Dune: Part Three' Premiere Over Costume Designer's Dalai Lama Comment",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Poland Accuses Russia of Paying Teenagers to Spray Provocative Graffiti on Monuments",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Ugandan General Running for President Jails Former Army Chief Over Social Media Feud",
         "gist": ""
       }
     ]
