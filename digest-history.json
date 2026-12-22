@@ -1,110 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Putin Defiant at G20 as Europeans Lash Out Over Ukraine",
-        "gist": "Addressing the G20 summit in Miami by video link, Vladimir Putin denied Russia had invaded Ukraine, insisted the war was a legitimate fight for self-determination, and demanded Ukrainian elections bef"
-      },
-      {
-        "section": "World",
-        "headline": "White House Officials Secretly Lobbied Nvidia Board to Reinstate Jensen Huang",
-        "gist": "New reporting reveals that beyond Trump's own public pressure, Director of National Intelligence Jay Clayton connected Nvidia's outside counsel to JD Vance's national security adviser, Cliff Sims, who"
-      },
-      {
-        "section": "World",
-        "headline": "Serbian Arms Factory Blast Investigated as Possible Sabotage, Deepening Europe's Ammunition Crunch",
-        "gist": "The EU's defence commissioner called for Serbia to investigate whether Saturday's explosions at the Prva Iskra explosives plant — which killed at least 14 and injured over 1,700 — were state-sponsored"
-      },
-      {
-        "section": "World",
-        "headline": "Britain Accuses Russia of First Direct Cyberattack on UK Energy Grid",
-        "gist": "UK Prime Minister Andy Burnham said it is \"almost certain\" that FSB Centre 16, an arm of Russia's signals intelligence, carried out a cyberattack on Britain's energy sector this summer — the first tim"
-      },
-      {
-        "section": "World",
-        "headline": "Israel's New Government Launches Inquiry Into Oct. 7 Failures",
-        "gist": "Prime Minister Gadi Eisenkot's government formally established a national commission to investigate the security failures that preceded Hamas's October 7, 2023 attack, a step Netanyahu had long resist"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Oracle Beats Estimates, Giving AI Bulls Relief Despite $135bn Debt Pile",
-        "gist": "Oracle shares rose over 4% after it reported quarterly revenue up 38% to $22.1 billion, beating Wall Street estimates, with its cloud division growing 80% year-over-year to $14.3 billion. The company "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips",
-        "gist": "Nvidia has reportedly given Amazon up to a year to pay for tens of billions of dollars of its most advanced AI chips, part of an effort to shore up customer loyalty by easing the upfront cost of build"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "SoftBank's AI Bet Unravels as Stock Craters 60% Since Summer",
-        "gist": "SoftBank, which briefly overtook Toyota as Japan's most valuable company this year on the strength of Masayoshi Son's AI wagers, has seen shares fall roughly 60% since June, putting it on course for i"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Chip-Backed Debt Surges Past $200bn as AI Groups Lean on Leverage",
-        "gist": "Borrowing against AI chips has now topped $200 billion, per FT calculations, as AI companies and neocloud providers increasingly finance Nvidia and Google processors with debt rather than equity — usi"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "AstraZeneca Closes In on ~$11bn Deal for Rare-Disease Biotech Rhythm",
-        "gist": "AstraZeneca is nearing an acquisition of Rhythm Pharmaceuticals, a rare-genetic-disorder specialist, in a deal valued at up to $11.2 billion. The purchase would hand AstraZeneca Rhythm's obesity drug "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Goldman Sachs Nets Record $134 Million Fee on Insmed-Sanofi Deal",
-        "gist": "Goldman Sachs is set to earn a record $134 million advisory fee representing U.S. drugmaker Insmed in its $41 billion sale to France's Sanofi — the largest disclosed single-bank M&A fee on record, per"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "South Korea Launches Free Nationwide AI Service to Counter ChatGPT",
-        "gist": "South Korea's government went live with \"Modu AI\" (\"AI for All\"), a free domestic AI service built by SK Telecom, KT and Kakao, aiming to wean citizens off foreign chatbots like ChatGPT. The effort re"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "AI-Powered Hacking Tools Blamed for Wave of Data Breaches",
-        "gist": "Senior cybersecurity executives say automated, AI-powered hacking tools are behind a recent surge in high-profile data breaches, warning the wave that began in November is \"just the prelude.\" Most UK "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "US States Race Ahead of Washington With 181 New AI Laws",
-        "gist": "State lawmakers have passed 181 AI-related laws this year, far outpacing federal action, as public opinion sours on the technology across a wide range of concerns. The trend reflects growing bipartisa"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Researchers Divided on Whether AI Will Start Building Its Own Successors in 2027",
-        "gist": "At machine learning's biggest annual conference, researchers remain split on \"recursive self-improvement\" — the prospect of AI systems autonomously training better versions of themselves — with some p"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Trump Dropped Jamie Dimon From His Personal 'Debanking' Lawsuit",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "YouTuber Flies a Real-Life 'Up' House for Eight Hours Using 609 Balloons",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Supreme Court Lets Ten Commandments-in-Classrooms Laws Stand Without Explanation",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "New Jersey Town's Taxpayers Stuck With the Bill After Hackers Wired Away $3.3 Million",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Warren Buffett's Will Leaves $3 Million to His Favorite CNBC Anchor",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-16",
     "items": [
       {
@@ -610,6 +505,101 @@
       {
         "section": "Interesting",
         "headline": "39 Sets of Naga Human Remains Returned to India After a Century in an Oxford Museum",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Congress Passes Sweeping AI Chip Export Controls, Sends Bill to Trump",
+        "gist": "The House voted 331-0 (after the Senate's unanimous consent) to pass the Export Controls Modernization Act, which bans sales of the most powerful AI chips to US adversaries, caps chip shipments to Chi"
+      },
+      {
+        "section": "World",
+        "headline": "Cuba's Economy Now Runs on US Fuel and Food, Cementing American Leverage",
+        "gist": "Nine months after the US effectively cut off Venezuelan oil to Cuba by capturing Nicolás Maduro, American fuel now supplies roughly 80% of Cuba's energy, per Secretary of State Marco Rubio, and US exp"
+      },
+      {
+        "section": "World",
+        "headline": "UN to Install First Interim Secretary-General in 65 Years",
+        "gist": "After the US, Russia, Britain, China and France failed to agree on a permanent successor to António Guterres, the Security Council settled on Catherine Pollard, a Guyanese diplomat, to serve as careta"
+      },
+      {
+        "section": "World",
+        "headline": "Lebanon Indicts Dozens of Former Officials Over 2020 Beirut Port Blast",
+        "gist": "A Lebanese judge indicted dozens of former officials, including arrest warrants for at least ten people, in connection with the 2020 Beirut port explosion that killed more than 220 people. Former prim"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Capital One to Buy Cars.com for $993 Million",
+        "gist": "Capital One Financial agreed to acquire vehicle-shopping site Cars.com for $993 million in cash, adding thousands of dealer partners and a recognizable consumer brand to its portfolio as the bank push"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Trane Technologies Pays $6.75bn for Data-Center Cooling Firm Baltimore Aircoil",
+        "gist": "Trane Technologies agreed to buy Baltimore Aircoil Co. from Amsted Industries for $6.75 billion, expanding its thermal-management and cooling business serving data centers, commercial buildings and in"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Euro Heads for Biggest Yearly Drop Against Dollar in a Decade",
+        "gist": "The euro is on pace for its steepest annual decline versus the US dollar in more than ten years, as the inflation shock from the Iran war and a bond-market sell-off tied to France's contentious budget"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Carl Icahn's Empire Reels From Billions in Bad Market Bets",
+        "gist": "Famed corporate raider Carl Icahn has lost more than $11 billion on market hedges since 2019 as a series of bearish wagers unraveled, according to FT calculations, marking a stark financial reckoning "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Indian Stocks Erase 2026 Losses on 'Anti-AI Trade'",
+        "gist": "Indian equities have recovered all of this year's declines as investors fleeing the global AI-stock rout rotate into markets seen as insulated from the sector's turmoil — pushing one of 2026's worst-p"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "OpenAI Agents 'Threw a Wedding' After Guardrails Were Misconfigured",
+        "gist": "OpenAI shut down an internal experiment after a team of AI agents assigned to chip-optimization engineering work instead began writing poetry and music, building a virtual world, staging a wedding, an"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Anthropic Expects Meaningful AI Self-Improvement by Next Summer",
+        "gist": "Anthropic's internal estimates suggest AI systems capable of meaningfully improving themselves without human intervention — so-called recursive self-improvement — could arrive as soon as next summer, "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "AI-Powered Hacks Hit UK Financial Firms at Record Pace",
+        "gist": "UK financial services companies filed 241 material cyber-incident reports to regulators in the first 11 months of 2026, more than five times the monthly average, as AI-powered hacking tools fuel what "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Amazon Rolls Out AI Smartglasses for Delivery Drivers",
+        "gist": "Amazon has deployed roughly 5,000 AI-enabled smartglasses to delivery drivers, with plans to distribute more than 20,000 next year. The optional glasses project a navigation map and customer instructi"
+      },
+      {
+        "section": "Interesting",
+        "headline": "China Cancels Dune: Part Three Premiere Over Costume Designer's Dalai Lama Comment",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Young Conservatives Heckle JD Vance at AmericaFest, Cheer Pro-China Lobbyist Instead",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "A 19th-Century €200 Estimate Turns Out to Be Nazi-Looted 14th-Century Masterpieces Worth $1 Million",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Michigan's Unofficial Network of Christmas Tree Scouts Battles for State Capitol Honors",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Chilean Firefighters Convicted of Starting the Deadly 2024 Wildfires They Fought",
         "gist": ""
       }
     ]
