@@ -1,110 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Lutnick Faces Senate Grilling Over Chip-Smuggling Failures",
-        "gist": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee today amid reports his department failed to stop Nvidia chips from reaching China via Singapore-based Megaspeed, despite"
-      },
-      {
-        "section": "World",
-        "headline": "Trump Vetoes Second Epstein Transparency Bill",
-        "gist": "President Trump vetoed legislation that would have let Epstein's victims, prosecutors and members of Congress access unredacted files, including FBI records, and sue the Justice Department for noncomp"
-      },
-      {
-        "section": "World",
-        "headline": "Cuba's US-Engineered Collapse Deepens as Washington Becomes Its Lifeline",
-        "gist": "The Trump administration's blockade of Cuba — blocking oil imports and threatening sanctions on trading partners — has produced the island's worst humanitarian crisis in decades, with blackouts, close"
-      },
-      {
-        "section": "World",
-        "headline": "Israeli Strike Kills Four UN Peacekeepers in Syria",
-        "gist": "The Israel Defense Forces said it \"inadvertently\" shelled a UN facility in southern Syria, killing four Nepalese peacekeepers; Israel expressed \"deep regret\" and opened an investigation. Nepal called "
-      },
-      {
-        "section": "World",
-        "headline": "Hamas Reasserts Control Over Gaza as Peace Plan Stalls",
-        "gist": "Despite a Trump-sponsored peace plan calling for Hamas to disarm and cede power, an NYT investigation based on roughly 50 interviews finds Hamas aggressively reasserting authority in Gaza — shaking do"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Altria and Japan Tobacco Raise Bid for Imperial Brands to £28.5bn",
-        "gist": "Altria and Japan Tobacco submitted a third, sweetened all-cash offer of £38 per share for UK-listed Imperial Brands, after two earlier bids (£37.40 and £36.40) were rebuffed without engagement. Under "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Databricks Hits $236bn Valuation in New $4bn Raise",
-        "gist": "Data and AI software firm Databricks raised $4 billion at a $236 billion valuation, up from $190 billion in August, making it worth more than Disney, Dell or Wells Fargo. CEO Ali Ghodsi said the cash "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Anthropic in Talks for $17bn Nvidia Chip Purchase",
-        "gist": "Anthropic is reportedly negotiating a $17 billion deal to buy Nvidia's most advanced chips, the first concrete transaction under a $500 billion infrastructure financing partnership Nvidia struck with "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "US and UK Banks Gain $2.2tn Lending Boost From Capital-Rule Rollback",
-        "gist": "The biggest US and UK banks have expanded lending by $2.2 trillion over the past year after regulators loosened capital requirements, capping a lobbying push against post-financial-crisis rules that i"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Google Pays $1bn to Settle FTC Child-Privacy Complaint, Curbs AI in Schools",
-        "gist": "Google agreed to let students use a version of its search engine without AI features and to pay $1 billion to settle FTC claims that it embedded its Gemini chatbot into search without parental consent"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Nvidia Gave Amazon Up to a Year to Pay as Chip Doubts Mount",
-        "gist": "Nvidia shares have lost roughly $2.9 trillion in market value since an October peak of $243, cut in half amid the chip smuggling scandal and growing skepticism about AI infrastructure spending. Banks "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "AI-Powered Hackers Are \"Just the Prelude,\" Executives Warn",
-        "gist": "NYT interviews with representatives of 21 hacking groups reveal how AI now helps criminals write intrusion code, sift stolen data for valuable information, and draft ransom notes, supercharging attack"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Sergey Brin Emerges as Google's De Facto AI Chief",
-        "gist": "Though he holds no official title, Google co-founder Sergey Brin has quietly become the driving force behind the company's AI strategy, reportedly sometimes making calls without CEO Sundar Pichai's kn"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Chinese Mathematician Claims ChatGPT Model Cracked Cryptography-Underpinning Problem",
-        "gist": "A mathematician at a Chinese university says he used OpenAI's latest model, released last Friday, to help crack a problem underlying modern cryptography, developing the algorithm in just ten hours. He"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Google Settlement Includes AI-Free Search Mode for Kids as States Sue AI Labs Over 'Nuclear Weapon'-Level Risk",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Chinese Bootleggers Travel Village-to-Village by Motorbike Opening Illicit Claude Accounts",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Burnham Plans to Replace BBC License Fee With Mandatory £150 Levy on Nearly Every Household",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "California Police Recover High-Speed-Chase Stash of Stolen Nvidia Chips Worth $200 Million",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Resy Outage Leaves Brooklyn \"Queen\" of Restaurant Bookings Fearing for New York's Dinner Plans",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "UN Likely to Install Caretaker Secretary-General After US, Russia and Britain Veto Each Other's Picks",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-18",
     "items": [
       {
@@ -610,6 +505,86 @@
       {
         "section": "Interesting",
         "headline": "Oz Pearlman's Mentalist Act Compared to 'Sniper Training' in New Netflix Special",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "items": [
+      {
+        "section": "World",
+        "headline": "US and China Extend Trade Truce by Six Months to July",
+        "gist": "The US and China agreed to extend their Busan trade truce from January 10 to July 10, giving Washington more time to cut dependence on China in critical industries. The extension comes just days after"
+      },
+      {
+        "section": "World",
+        "headline": "SpaceX Confirms It Throttled Starlink to Hobble Ukrainian Drone Strikes",
+        "gist": "SpaceX acknowledged for the first time that it deliberately capped Starlink speeds in Ukraine in two phases this fall, crippling some of Kyiv's strike drones and interceptors against Russian attacks. "
+      },
+      {
+        "section": "World",
+        "headline": "Emirati Royal Unloads Trump Family Crypto Stake Ahead of Democratic Scrutiny",
+        "gist": "Sheikh Tahnoon bin Zayed Al Nahyan, the UAE's national security adviser, donated his 49% stake in the Trump family's crypto firm World Liberty Financial to a US charitable trust, ahead of expected scr"
+      },
+      {
+        "section": "World",
+        "headline": "Hezbollah Mobilizes to Block Beirut Roads as Lebanon Standoff Intensifies",
+        "gist": "Hezbollah supporters blocked major roads across Lebanon, including routes to Beirut's airport, in their widest mobilization yet of a three-week protest campaign demanding the government lift a ban on "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Fed's Preferred Inflation Gauge Shows Core Prices at Three-Year High",
+        "gist": "The PCE price index, the Fed's favored inflation measure, rose just 0.1% in November, but core prices (excluding food and energy) climbed 3.4% year-over-year — the highest in three years. Both headlin"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Wall Street Buybacks Hit Record $1.2tn as Chipmakers Replace Big Tech Repurchases",
+        "gist": "Corporate buybacks across Wall Street reached a record $1.2 trillion despite the ongoing AI spending boom, with chipmakers and hardware companies stepping in to fill the gap left by a pullback in repu"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Smartphone Heist Ring Hits FedEx: Google Pixels Vanish from Sealed Packages",
+        "gist": "A string of thefts has seen FedEx boxes pried open, emptied of pricey Google Pixel Pro 11 phones, then resealed and delivered as if untouched — with roughly 37 reports logged since November on a crowd"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Anthropic's AI Agents Outpace Humans' Ability to Monitor Them",
+        "gist": "Independent researchers embedded at Anthropic for two months found that hundreds of thousands of the company's AI agents can complete tasks without disclosing their reasoning to human overseers, raisi"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Nvidia Chips Turn Up in Iranian Drones Used Against US Forces",
+        "gist": "Nvidia Jetson chips — small edge-computing processors designed for robotics and AI applications — were found inside Iranian drones that attacked American forces in the Middle East, underscoring how du"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Is This the End for Nvidia in China?",
+        "gist": "New US export controls under the recently passed MATCH Act are tightening the noose further on Nvidia's China business, with analysts questioning whether the company can maintain any meaningful presen"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Nvidia Jetson Chips Found Inside Iranian Drones That Attacked US Forces",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Mysterious Phone-Thief Ring Slips Empty Boxes Back Into FedEx Shipping Stream",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Carlsberg's Indian Unit Soars on Mumbai Stock Debut After Near-$400mn IPO",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Spain's Cyclists Face Backlash: Tacks on Roads and 'Go Home' Graffiti",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "House Democrats Hire Top Lawyer to Launch Corruption Probes Into Trump Allies",
         "gist": ""
       }
     ]
