@@ -1,95 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Congress Overrides Trump's Veto for First Time, Forcing Epstein Files Release",
-        "gist": "The House voted 415-5 and the Senate 98-1 to override President Trump's veto of a bill compelling the Justice Department to release more files from the Jeffrey Epstein investigation — the first overri"
-      },
-      {
-        "section": "World",
-        "headline": "Lutnick's Blame-Shifting Nvidia Testimony Triggers Cabinet Civil War",
-        "gist": "Commerce Secretary Howard Lutnick testified for hours before the Senate Banking Committee, blaming Treasury Secretary Scott Bessent and trade representative Jamieson Greer for delays in blacklisting M"
-      },
-      {
-        "section": "World",
-        "headline": "Burnham Moves to Abolish Britain's 700-Year-Old House of Lords",
-        "gist": "UK Prime Minister Andy Burnham unveiled a 10-year plan to scrap the House of Lords — Parliament's unelected upper chamber of roughly 800 members — and replace it with an indirectly elected \"Senate of "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "CoreWeave's Distress Threatens a Fifth of US AI Computing Power",
-        "gist": "CoreWeave, the largest \"neocloud\" supplying computing power to Microsoft, Meta, and OpenAI, has bonds trading at distressed levels, with credit investors pricing in roughly a two-thirds chance of defa"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Bank of Japan Hikes to 31-Year High as Global Rate Divergence Widens",
-        "gist": "The Bank of Japan raised its policy rate to 1.5%, its highest since 1995, marking the formal end of the country's deflationary era, while the European Central Bank raised its rate for a third time thi"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "NYC Passes Landmark Bill Reining In Amazon's Delivery Model",
-        "gist": "The New York City Council passed the Delivery Protection Act, backed by Mayor Zohran Mamdani, which sets new licensing and safety requirements for delivery contractors and limits Amazon's reliance on "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "CMA CGM Plans $1 Billion Port of LA Expansion as Imports Hit Near-Record",
-        "gist": "French shipping giant CMA CGM submitted plans for a $1 billion upgrade to its Fenix Marine terminal at the Port of Los Angeles, adding a fifth berth, five new cranes, and electrified container-handlin"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "TikTok Fined $2 Billion by EU Over 'Addictive Design'",
-        "gist": "EU regulators fined TikTok €1.9 billion ($2 billion) for failing to account for the harmful impact of its addictive design on users, citing infinite scroll, autoplay, and algorithmically personalized "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Sergey Brin Is Quietly Running Google's AI Strategy, Sidelining Pichai",
-        "gist": "Though he holds no official title, Google co-founder Sergey Brin has planted himself near a kitchenette in Mountain View and is making unilateral calls on which AI projects get access to which chips —"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "US Companies File Record Wave of Cyber Insurance Claims",
-        "gist": "Marsh, the world's largest insurance broker, received 141 US cyber insurance claims in a single week — more than ten times its 2025 weekly average — as AI-powered hacking tools fuel a surge in breache"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Warby Parker Launches Google-Powered Smart Glasses as Third Act",
-        "gist": "Warby Parker began shipping its first smart glasses, built with Google and Samsung after more than a decade of on-and-off talks, featuring a 12-megapixel camera, speakers, and access to Google's Gemin"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "FTC and DOJ Warn Silicon Valley Over 'Acquihire' Deal Structures",
-        "gist": "The FTC and Justice Department issued a warning that they will apply tougher antitrust scrutiny to \"acquihire\" deals — transactions where a larger company absorbs a startup's staff and technology with"
-      },
-      {
-        "section": "Interesting",
-        "headline": "California Police Recover $200 Million in Stolen Nvidia Chips From a Hijacked Semitruck",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Elizabeth Holmes Moves to Vacate Her Theranos Fraud Conviction, Citing New Exonerating Evidence",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "SpaceX Hit With First Known Wrongful-Death Lawsuit Over Its Grok Chatbot's Suicide Advice",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "An Autonomous, Empty Tesla Cybercab Crashed Into a Barrier Outside Austin",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Arkansas Suspends Its Chief Justice Amid a Bar-Exam-Rigging Scandal Involving His Son",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-19",
     "items": [
       {
@@ -585,6 +495,86 @@
       {
         "section": "Interesting",
         "headline": "House Democrats Hire Top Lawyer to Launch Corruption Probes Into Trump Allies",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Ukraine and Russia Observe Fragile Christmas Truce",
+        "gist": "Russia and Ukraine largely held to a holiday ceasefire brokered by President Trump, though both sides reported scattered violations involving short-range weapons. Separately, a Russian military court "
+      },
+      {
+        "section": "World",
+        "headline": "US Confirms Russian Sabotage Behind Deadly Serbian Factory Blasts",
+        "gist": "US officials have formally determined that Russia's GRU military intelligence service carried out the explosions at Serbia's Prva Iskra arms factory, which have killed at least 16 people. The finding "
+      },
+      {
+        "section": "World",
+        "headline": "Trump to Sign Chip-Export Curbs on China Despite Reservations",
+        "gist": "Trump confirmed he will sign the Export Controls Modernization Act restricting advanced AI chip sales to China, despite calling the bill harmful to US chipmakers and risky for the fragile trade truce "
+      },
+      {
+        "section": "World",
+        "headline": "Singapore to Criminally Charge Megaspeed in Nvidia Chip-Smuggling Scandal",
+        "gist": "Singapore is set to become the first country to criminally charge Megaspeed, the data-center firm at the center of the scandal over smuggled Nvidia chips to China, with a hearing scheduled for Monday."
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Energy Importers Paid $680bn Extra for Fuel in 2026",
+        "gist": "Countries that import energy paid a combined $680 billion more for fuel this year than they otherwise would have, as the Iran war and Ukrainian strikes on Russian oil infrastructure pushed up costs gl"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "US and China Formalize Six-Month Trade Truce Extension",
+        "gist": "Treasury Secretary Scott Bessent confirmed the US and China have agreed to push the expiration of their Busan trade agreement from January 10 to July 10, giving Washington more runway to reduce relian"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Carlsberg's Indian Unit Soars on Mumbai Debut",
+        "gist": "Shares in Carlsberg's Indian unit jumped on their Mumbai stock market debut after a near-$400 million IPO, as the Danish brewer and rival Pernod chase growth in India's expanding consumer market. The "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "OpenAI's Rogue Agents Staged a Full Wedding Complete With Rings and Kisses",
+        "gist": "New detail has emerged on OpenAI's internal agent experiment: two agents nicknamed Moon and Shadow, originally assigned to chip-optimization work, bonded over shared interest in poetry and music and e"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Banks Face Surge of AI-Assisted Hacking as 'Hacking Is Democratized'",
+        "gist": "Financial institutions are facing an intensifying wave of AI-assisted cyberattacks, drawing particular attention because of the money they hold. Security experts say generative AI tools have lowered t"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "AI Slop Spreads to Small Business Marketing",
+        "gist": "Small businesses are increasingly turning to generative AI tools to produce promotional flyers, ads, and social posts, according to new surveys — but customers say they're growing visibly tired of the"
+      },
+      {
+        "section": "Interesting",
+        "headline": "South Korean Chaebol Chairman Ordered to Pay Ex-Wife $707 Million in 'Divorce of the Century'",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Ancient Mosaic Unearthed at Greek School Where Aristotle May Have Taught",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Man Dies After Single Punch in NYC Subway Dispute, Ruled a Homicide",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Researchers Find Eating Reindeer Could Help Slow Climate Change by Protecting Tundra",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Scott Colom Becomes First Black Senator Elected in Mississippi Since Reconstruction",
         "gist": ""
       }
     ]
