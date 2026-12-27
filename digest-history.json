@@ -1,55 +1,5 @@
 [
   {
-    "date": "2026-12-20",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Iran's Shipping Attacks Push Tankers Toward Indian Ports",
-        "gist": "Shipowners are increasingly rerouting Middle East cargo transfers to Indian ports as Iran escalates strikes on vessels off the Emirati coast, part of its widening campaign against Gulf shipping. The s"
-      },
-      {
-        "section": "World",
-        "headline": "Right-Wing Israelis Rally Against Eisenkot Government",
-        "gist": "Thousands of right-wing Israelis demonstrated in Tel Aviv against the country's new government, responding to a call from former prime minister Benjamin Netanyahu. The protests come as Prime Minister "
-      },
-      {
-        "section": "World",
-        "headline": "US Intelligence Links Russia to Serbian Factory Blasts",
-        "gist": "US intelligence officials are said to have blamed Russia's military spy service, the GRU, for the explosions at Serbia's Prva Iskra arms factory, which have now killed at least 16 people. The attribut"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Diehl Family Joins Bidding War for TK Elevator",
-        "gist": "Germany's Diehl industrialist family has entered the race to acquire TK Elevator, the elevator-making unit being spun out of Thyssenkrupp, joining a field of global private equity firms. The family is"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "UK Pairs With AI Startup Valarian for Battlefield Lessons",
-        "gist": "Britain's Ministry of Defence has agreed to work with AI startup Valarian to extract battlefield lessons from the war in Ukraine, as concerns grow in London over reliance on foreign defense-tech suppl"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "India's Data Centre Boom Hits a Water Wall",
-        "gist": "India's rush to build AI data centers is running into a backlash over water scarcity, as the cooling demands of new facilities collide with already-stressed local supplies. The tension echoes similar "
-      },
-      {
-        "section": "Interesting",
-        "headline": "China Cancels 'Dune: Part Three' Premiere Over Costume Designer's Dalai Lama Comment",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Poland Accuses Russia of Paying Teenagers to Spray Provocative Graffiti on Monuments",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Ugandan General Running for President Jails Former Army Chief Over Social Media Feud",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-21",
     "items": [
       {
@@ -575,6 +525,66 @@
       {
         "section": "Interesting",
         "headline": "Long Island Couple Finds Long-Lost First Edition of Moby-Dick Stolen From NYPL in a 1931 Heist",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Russia Strikes Kyiv Again as Christmas Truce Collapses",
+        "gist": "Russia launched fresh missile strikes on Ukraine after the Christmas ceasefire lapsed, killing at least one person and injuring 13 as parts of Kyiv lost power and water. The attack follows a pattern s"
+      },
+      {
+        "section": "World",
+        "headline": "Shia Militia Threatens US Embassy in Baghdad",
+        "gist": "Kataib Hizbollah, an Iran-backed Iraqi militia, has threatened the US embassy in Baghdad and businesses tied to Iraqi PM Ali al-Zaidi, escalating tensions as he tries to bring the country's armed fact"
+      },
+      {
+        "section": "World",
+        "headline": "Houthi Missile Hits Riyadh, Killing Two",
+        "gist": "A Houthi attack struck Riyadh, the Saudi capital, killing two people and injuring at least 24 others, Saudi authorities said."
+      },
+      {
+        "section": "World",
+        "headline": "China Still Dominates Congo Mining a Year After Trump's Minerals Deal",
+        "gist": "A year after Washington struck a deal aimed at securing critical minerals from the Democratic Republic of Congo, the US has made scant progress — China continues to dominate the country's mining secto"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Value Stocks Beat Growth by Widest Margin in Decades",
+        "gist": "Defensive 'value' stocks have outperformed growth names by the widest margin in decades this year, as the unwinding of the AI-driven rally pushed investors toward companies seen as safer bets against "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Global House Prices Suffer Longest Losing Streak Since 2008",
+        "gist": "Real house prices — adjusted for inflation — are on their longest losing streak since the 2008 financial crisis, as higher interest rates and squeezed household budgets weigh on property markets acros"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Mexico Rides US AI Infrastructure Boom to Build Chip Sector",
+        "gist": "A surge in US infrastructure spending tied to the AI buildout is fueling a jump in Mexican tech exports, as Mexico tries to parlay its proximity to American demand into a homegrown chip sector — thoug"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Companies Embrace Quirky AI Use Cases, From Cow Monitoring to 'Chief Vibes Officers'",
+        "gist": "Businesses spent 2026 boasting about AI adoption in increasingly offbeat ways — from livestock-monitoring systems promising happier chickens to staff-facing bots dubbed 'chief vibes officers.' The tre"
+      },
+      {
+        "section": "Interesting",
+        "headline": "World's Largest Wine Cellar, 1.8 Million Bottles Strong, Sits in Moldova",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Himalayan Pink Salt's Surprisingly Tangled Geopolitics: Mined in Pakistan, Marketed by India",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Japanese Robotics Boss Says Forget Humanoids for Routine Factory Work",
         "gist": ""
       }
     ]
