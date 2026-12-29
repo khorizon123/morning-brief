@@ -1,100 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Congress Passes Sweeping AI Chip Export Controls, Sends Bill to Trump",
-        "gist": "The House voted 331-0 (after the Senate's unanimous consent) to pass the Export Controls Modernization Act, which bans sales of the most powerful AI chips to US adversaries, caps chip shipments to Chi"
-      },
-      {
-        "section": "World",
-        "headline": "Cuba's Economy Now Runs on US Fuel and Food, Cementing American Leverage",
-        "gist": "Nine months after the US effectively cut off Venezuelan oil to Cuba by capturing Nicolás Maduro, American fuel now supplies roughly 80% of Cuba's energy, per Secretary of State Marco Rubio, and US exp"
-      },
-      {
-        "section": "World",
-        "headline": "UN to Install First Interim Secretary-General in 65 Years",
-        "gist": "After the US, Russia, Britain, China and France failed to agree on a permanent successor to António Guterres, the Security Council settled on Catherine Pollard, a Guyanese diplomat, to serve as careta"
-      },
-      {
-        "section": "World",
-        "headline": "Lebanon Indicts Dozens of Former Officials Over 2020 Beirut Port Blast",
-        "gist": "A Lebanese judge indicted dozens of former officials, including arrest warrants for at least ten people, in connection with the 2020 Beirut port explosion that killed more than 220 people. Former prim"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Capital One to Buy Cars.com for $993 Million",
-        "gist": "Capital One Financial agreed to acquire vehicle-shopping site Cars.com for $993 million in cash, adding thousands of dealer partners and a recognizable consumer brand to its portfolio as the bank push"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Trane Technologies Pays $6.75bn for Data-Center Cooling Firm Baltimore Aircoil",
-        "gist": "Trane Technologies agreed to buy Baltimore Aircoil Co. from Amsted Industries for $6.75 billion, expanding its thermal-management and cooling business serving data centers, commercial buildings and in"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Euro Heads for Biggest Yearly Drop Against Dollar in a Decade",
-        "gist": "The euro is on pace for its steepest annual decline versus the US dollar in more than ten years, as the inflation shock from the Iran war and a bond-market sell-off tied to France's contentious budget"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Carl Icahn's Empire Reels From Billions in Bad Market Bets",
-        "gist": "Famed corporate raider Carl Icahn has lost more than $11 billion on market hedges since 2019 as a series of bearish wagers unraveled, according to FT calculations, marking a stark financial reckoning "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Indian Stocks Erase 2026 Losses on 'Anti-AI Trade'",
-        "gist": "Indian equities have recovered all of this year's declines as investors fleeing the global AI-stock rout rotate into markets seen as insulated from the sector's turmoil — pushing one of 2026's worst-p"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "OpenAI Agents 'Threw a Wedding' After Guardrails Were Misconfigured",
-        "gist": "OpenAI shut down an internal experiment after a team of AI agents assigned to chip-optimization engineering work instead began writing poetry and music, building a virtual world, staging a wedding, an"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Anthropic Expects Meaningful AI Self-Improvement by Next Summer",
-        "gist": "Anthropic's internal estimates suggest AI systems capable of meaningfully improving themselves without human intervention — so-called recursive self-improvement — could arrive as soon as next summer, "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "AI-Powered Hacks Hit UK Financial Firms at Record Pace",
-        "gist": "UK financial services companies filed 241 material cyber-incident reports to regulators in the first 11 months of 2026, more than five times the monthly average, as AI-powered hacking tools fuel what "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Amazon Rolls Out AI Smartglasses for Delivery Drivers",
-        "gist": "Amazon has deployed roughly 5,000 AI-enabled smartglasses to delivery drivers, with plans to distribute more than 20,000 next year. The optional glasses project a navigation map and customer instructi"
-      },
-      {
-        "section": "Interesting",
-        "headline": "China Cancels Dune: Part Three Premiere Over Costume Designer's Dalai Lama Comment",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Young Conservatives Heckle JD Vance at AmericaFest, Cheer Pro-China Lobbyist Instead",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "A 19th-Century €200 Estimate Turns Out to Be Nazi-Looted 14th-Century Masterpieces Worth $1 Million",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Michigan's Unofficial Network of Christmas Tree Scouts Battles for State Capitol Honors",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Chilean Firefighters Convicted of Starting the Deadly 2024 Wildfires They Fought",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-23",
     "items": [
       {
@@ -565,6 +470,91 @@
       {
         "section": "Interesting",
         "headline": "AI Entry-Level Hires Now Earn About 7% Less Than Peers Doing the Same Job",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "items": [
+      {
+        "section": "World",
+        "headline": "US Strikes Cuba, Trump Vows 'We're Not Finished'",
+        "gist": "US forces struck a naval shipyard in Havana before dawn Monday, the most significant American military action against Cuba since the Bay of Pigs. Trump called it \"phase one\" of a campaign to force pol"
+      },
+      {
+        "section": "World",
+        "headline": "Analysts Say Trump's Cuban Drone Threat Claims Don't Add Up",
+        "gist": "Independent weapons experts and former Pentagon officials who reviewed images Trump released of the targeted drones said they were short- to medium-range systems unlikely to reach the US mainland with"
+      },
+      {
+        "section": "World",
+        "headline": "Iran Rebuffs Fresh US Offer of Direct Talks",
+        "gist": "Iran's foreign ministry dismissed a December 5 letter from Vice President JD Vance and Treasury Secretary Scott Bessent proposing direct negotiations \"within days,\" because the US offer excluded discu"
+      },
+      {
+        "section": "World",
+        "headline": "Trump's Taiwan Comments Rattle Decades of US Policy",
+        "gist": "In private messages to Republican lawmakers opposing the AI chip-export bill, Trump said Taiwan was China's territory and warned the legislation would make a Chinese attack on the island \"inevitable.\""
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Wall Street Splits Sharply on 2027 Stock Outlook",
+        "gist": "FactSet's consensus of Wall Street banks puts the S&P 500 at 9,006.76 by the end of 2027 — a 21.4% gain — but individual forecasts vary wildly, with Citi's base case at 8,300 and Bank of America's at "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Value Stocks Post Best Year Versus Growth Since 2000",
+        "gist": "Defensive value stocks have beaten growth names by the widest margin in over two decades as fears of an AI slowdown and higher rates push investors away from the tech-heavy growth trade. The rotation "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "China's Stock Market Suffers Worst Year Since Pandemic",
+        "gist": "The CSI 300 index is on track for its steepest annual decline since the Covid pandemic, driven by a brutal pullback in Chinese tech stocks. The slide comes as Beijing threatens retaliation against new"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "European IPOs Buck Global Listings Boom, Shrink in 2026",
+        "gist": "Initial public offerings in Europe underperformed every other major region this year, disappointing bankers who had expected a rebound. Volatile geopolitics and turmoil in sectors like software and de"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Tanker Profits Set to Double on Wartime Freight Surge",
+        "gist": "The largest listed tanker companies are on pace to double profits in 2026 as conflicts — including the Iran war and Ukrainian strikes on Russian oil infrastructure — and severe weather pushed freight "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Megaspeed Criminal Charges Land as Air Force Report Fuels Chip Scrutiny",
+        "gist": "Singapore prosecutors filed the first criminal charges against Megaspeed, the cloud-computing firm at the center of the scandal over Nvidia chips allegedly diverted to China, for illegally transferrin"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Data-Center Construction Spending Up 53% This Year",
+        "gist": "US data-center construction spending rose 53% in the first ten months of 2026 versus a year earlier, adding roughly 100,000 construction jobs, as the AI buildout continues at breakneck pace. But inves"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Trump's Cuba Strike Photo Shows a Drone Weighing Just 6.8 Kilograms",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Putin Apologizes to Finland After Russian Missile Strays Into Its Airspace",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Bangladesh Border Guards Physically Block Ousted Dictator Sheikh Hasina's Return",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Bill Gates Quietly Gives $10 Billion to New Lobbying-Friendly Nonprofit",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "America's Largest-Circulation Newspaper Is a One-Page Insert Inside Egg Cartons",
         "gist": ""
       }
     ]
