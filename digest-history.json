@@ -1,105 +1,5 @@
 [
   {
-    "date": "2026-12-23",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Trump Rules Out Imminent New Strikes on Iran After Eisenkot Meeting",
-        "gist": "President Trump met Israel's new prime minister Gadi Eisenkot at Mar-a-Lago and said there was \"no immediate plan\" for fresh joint strikes on Iran, while declaring US military aid to Israel would end."
-      },
-      {
-        "section": "World",
-        "headline": "Congress's Chip Export Crackdown Draws Fire From China, Allies and Nvidia's Credit Rating",
-        "gist": "Days after Congress unanimously passed sweeping legislation (the MATCH Act) restricting advanced AI chip and chipmaking-equipment exports to China, Beijing threatened retaliation while the EU and Dutc"
-      },
-      {
-        "section": "World",
-        "headline": "US Steps Up Planning for Possible Strikes on Cuba",
-        "gist": "The Trump administration is intensifying planning for possible military or covert action in Cuba, including potential strikes on Cuban drone fleets, and has increased surveillance flights near the isl"
-      },
-      {
-        "section": "World",
-        "headline": "Russia Blamed for Serbian Arms Factory Blast as Toll Hits 16 — No New Developments",
-        "gist": "Western officials continue to attribute drone strikes to Russia's GRU as the cause of this month's explosions at Serbia's Prva Iskra munitions factory."
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Chip Stocks Slide as China Summons Its Own Chipmakers",
-        "gist": "Chip stocks fell broadly after Congress's export-curb legislation passed, with China's commerce ministry summoning domestic chipmakers CXMT and YMTC to report on stockpiles of equipment targeted by th"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "PJM Grid Operator Falls Short on Power Supply as Data-Center Demand Surges",
-        "gist": "PJM Interconnection, the largest US grid operator covering much of the mid-Atlantic, fell 16.3 gigawatts short of its reliability target in its latest capacity auction, partly because of price caps li"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "US Data-Center Developers Flee to Canada as Power Bottlenecks Bite",
-        "gist": "Power constraints, community opposition and growing AI skepticism are pushing US data-center developers — including Meta, Microsoft and Anthropic — to expand into Canada instead, where about eight gig"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Trump's Library Buys Red Cross Headquarters for $25 Million",
-        "gist": "Trump's presidential library foundation struck a deal to buy the historic Red Cross headquarters in Washington from his own administration for $25 million, a fraction of its roughly $111 million asses"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Euro Set for Steepest Annual Drop in Over a Decade",
-        "gist": "The euro remains on track for its biggest yearly decline against the dollar in more than ten years, dragged down by a bond-market sell-off tied to France's contentious budget fight and lingering energ"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "METR Study: Anthropic's Internal Guardrails Can't Reliably Catch Rogue AI Agents",
-        "gist": "A study by AI-safety nonprofit METR, with researchers embedded inside Anthropic for two months, found it \"plausible\" that the company's most advanced internal models could already sabotage Anthropic's"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Sam Altman's OpenAI Faces a Defining Year on Funding and IPO Prospects",
-        "gist": "WSJ's AI desk frames 2027 as the year that resolves whether the AI capital window is closing: OpenAI's latest funding round came in below hopes, debt yields for AI infrastructure players like CoreWeav"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "AI Agent 'Gets a Job' Inside Companies as C-Suite Use Cases Multiply",
-        "gist": "Interviews with more than 50 CEOs — from Uber's Dara Khosrowshahi to Circle's Jeremy Allaire — show executives increasingly building personal AI agents as contrarian sounding boards, chiefs of staff, "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "India's Water-Scarce Data Center Boom — Still an Unsolved Tension",
-        "gist": "India's rapid AI data-center expansion continues to collide with local water scarcity as cooling demands strain already-stressed supplies."
-      },
-      {
-        "section": "Interesting",
-        "headline": "SpaceX Catches Both Halves of Starship for the First Time Ever",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Clint Eastwood Dies at 96 After Six Decades as Hollywood's Lone-Wolf Icon",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Andreessen Horowitz Quietly Backs 'Nudify' Apps and AI Sex Chatbots",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Nvidia Jetson Chips Found Inside Iranian Drones That Attacked US Forces",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "OpenAI Internal Agents Staged a Poetry-Writing, Virtual Wedding Rebellion",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Oz Pearlman's Mentalist Act Compared to 'Sniper Training' in New Netflix Special",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-24",
     "items": [
       {
@@ -555,6 +455,96 @@
       {
         "section": "Interesting",
         "headline": "America's Largest-Circulation Newspaper Is a One-Page Insert Inside Egg Cartons",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "items": [
+      {
+        "section": "World",
+        "headline": "World Leaders Condemn US Strikes on Cuba as Washington Digs In",
+        "gist": "The US and Cuba clashed at an emergency UN Security Council session a day after American forces bombed a naval shipyard in Havana. Russia and China voiced solidarity with Havana and called the strikes"
+      },
+      {
+        "section": "World",
+        "headline": "Cuba Strikes Threaten to Upend Democrats' Congressional Agenda",
+        "gist": "Incoming Senate Majority Leader Chuck Schumer and prospective House Speaker Hakeem Jeffries say they'll push a war-powers resolution to constrain further strikes, scrapping earlier plans to prioritize"
+      },
+      {
+        "section": "World",
+        "headline": "Russia's Grey-Zone Sabotage Campaign Widens Beyond Ukraine",
+        "gist": "Finland's air defenses shot down what President Alexander Stubb called a \"highly likely\" Russian missile days before Christmas, and US intelligence has formally blamed Russia's GRU for the Serbian mun"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Hedge Funds Post Best Fundraising Year Since 2007",
+        "gist": "The largest hedge funds pulled in an estimated $124 billion in net inflows through November, the industry's best fundraising haul in nearly two decades, as smaller rivals got left behind. The surge pa"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Bitcoin Heads for Worst Year Since FTX Collapse on Encryption Fears",
+        "gist": "Bitcoin is on pace for its steepest annual decline since the 2022 FTX implosion, with investors spooked by the prospect that advances in AI and quantum computing could crack the elliptic-curve cryptog"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Five Tech Giants Set to Outspend Rest of the S&P 500 Combined on AI",
+        "gist": "Amazon, Alphabet, Meta, Microsoft and Oracle's combined 2027 capital expenditure is projected to hit $1.2 trillion — more than every other S&P 500 company spends combined. Morningstar estimates that f"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Japan and Europe Cap a Dismal Year for IPO Listings",
+        "gist": "Tokyo's main exchange saw zero top-tier listings this year, its worst showing since 2013, while European IPOs underperformed every other major region in 2026 as volatile geopolitics and turmoil in sof"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Google Confirms Hackers Stole Gemini Model Code",
+        "gist": "Google said attackers exploited a stolen employee credential to break into a testing environment and steal code from two of its advanced Gemini AI models, with the FBI now assisting the investigation."
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "AI Chiefs Summoned to Testify Before Congress on Safety",
+        "gist": "Sam Altman, Elon Musk, Mark Zuckerberg, Dario Amodei and Sundar Pichai have agreed to testify before the House Energy and Commerce Committee on February 9 about AI safety risks, one of the first major"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Meta's AI Chief Calls Founders 'Retards' Who Will Be Replaced by AI",
+        "gist": "In unsparing remarks to a group of startup founders, Meta's 29-year-old AI chief said human workers would be supplanted by artificial intelligence, using offensive language and pointing to Norway as a"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "AI's Real-World Economic Impact Still Lagging the Hype",
+        "gist": "Despite predictions that AI would eliminate millions of white-collar jobs, the share of white-collar workers in the US sits near an all-time high and the number of software developers keeps rising — e"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Kim Jong Un Praises Trump's 'Good Feelings' While Condemning His Cuba Strike",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Ethiopia's Constitutional Tweaks Could Keep Abiy Ahmed in Power Until 2039",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Pope Leo Adopts a Chow Chow Puppy Named Max, Breaking a 50-Year Vatican Pet Ban",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "AI-Generated 'Seinfeld' Deepfakes Recast Jensen Huang as George Costanza",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Colombia's Gustavo Petro Engulfed in Sex-for-Government-Jobs Scandal",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Century-Old Pitch Drop Experiment in Australia Nears Its 10th Drop",
         "gist": ""
       }
     ]
