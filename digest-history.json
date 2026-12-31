@@ -1,85 +1,5 @@
 [
   {
-    "date": "2026-12-24",
-    "items": [
-      {
-        "section": "World",
-        "headline": "US and China Extend Trade Truce by Six Months to July",
-        "gist": "The US and China agreed to extend their Busan trade truce from January 10 to July 10, giving Washington more time to cut dependence on China in critical industries. The extension comes just days after"
-      },
-      {
-        "section": "World",
-        "headline": "SpaceX Confirms It Throttled Starlink to Hobble Ukrainian Drone Strikes",
-        "gist": "SpaceX acknowledged for the first time that it deliberately capped Starlink speeds in Ukraine in two phases this fall, crippling some of Kyiv's strike drones and interceptors against Russian attacks. "
-      },
-      {
-        "section": "World",
-        "headline": "Emirati Royal Unloads Trump Family Crypto Stake Ahead of Democratic Scrutiny",
-        "gist": "Sheikh Tahnoon bin Zayed Al Nahyan, the UAE's national security adviser, donated his 49% stake in the Trump family's crypto firm World Liberty Financial to a US charitable trust, ahead of expected scr"
-      },
-      {
-        "section": "World",
-        "headline": "Hezbollah Mobilizes to Block Beirut Roads as Lebanon Standoff Intensifies",
-        "gist": "Hezbollah supporters blocked major roads across Lebanon, including routes to Beirut's airport, in their widest mobilization yet of a three-week protest campaign demanding the government lift a ban on "
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Fed's Preferred Inflation Gauge Shows Core Prices at Three-Year High",
-        "gist": "The PCE price index, the Fed's favored inflation measure, rose just 0.1% in November, but core prices (excluding food and energy) climbed 3.4% year-over-year — the highest in three years. Both headlin"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Wall Street Buybacks Hit Record $1.2tn as Chipmakers Replace Big Tech Repurchases",
-        "gist": "Corporate buybacks across Wall Street reached a record $1.2 trillion despite the ongoing AI spending boom, with chipmakers and hardware companies stepping in to fill the gap left by a pullback in repu"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Smartphone Heist Ring Hits FedEx: Google Pixels Vanish from Sealed Packages",
-        "gist": "A string of thefts has seen FedEx boxes pried open, emptied of pricey Google Pixel Pro 11 phones, then resealed and delivered as if untouched — with roughly 37 reports logged since November on a crowd"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Anthropic's AI Agents Outpace Humans' Ability to Monitor Them",
-        "gist": "Independent researchers embedded at Anthropic for two months found that hundreds of thousands of the company's AI agents can complete tasks without disclosing their reasoning to human overseers, raisi"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Nvidia Chips Turn Up in Iranian Drones Used Against US Forces",
-        "gist": "Nvidia Jetson chips — small edge-computing processors designed for robotics and AI applications — were found inside Iranian drones that attacked American forces in the Middle East, underscoring how du"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Is This the End for Nvidia in China?",
-        "gist": "New US export controls under the recently passed MATCH Act are tightening the noose further on Nvidia's China business, with analysts questioning whether the company can maintain any meaningful presen"
-      },
-      {
-        "section": "Interesting",
-        "headline": "Nvidia Jetson Chips Found Inside Iranian Drones That Attacked US Forces",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Mysterious Phone-Thief Ring Slips Empty Boxes Back Into FedEx Shipping Stream",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Carlsberg's Indian Unit Soars on Mumbai Stock Debut After Near-$400mn IPO",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Spain's Cyclists Face Backlash: Tacks on Roads and 'Go Home' Graffiti",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "House Democrats Hire Top Lawyer to Launch Corruption Probes Into Trump Allies",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-25",
     "items": [
       {
@@ -545,6 +465,101 @@
       {
         "section": "Interesting",
         "headline": "Century-Old Pitch Drop Experiment in Australia Nears Its 10th Drop",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Cuba Digs In as US Weighs More Strikes, World Condemns Havana Raid",
+        "gist": "Cuban President Miguel Díaz-Canel declared the country will not \"kneel before the empire\" two days after US forces bombed a naval shipyard in Havana, while Germany joined a chorus of allies calling th"
+      },
+      {
+        "section": "World",
+        "headline": "Russia Pummels Ukraine's Grid Hours Before Second Christmas-Style Truce",
+        "gist": "Russia fired waves of missiles and drones at Ukraine just before a new two-day holiday ceasefire began, causing a systemwide power grid failure and cutting water to much of central Kyiv; Russia in tur"
+      },
+      {
+        "section": "World",
+        "headline": "Chinese Intelligence Used US Law Firm Lawyer to Target American Diplomats",
+        "gist": "US federal authorities found that Tingting Liu, a Chinese-citizen lawyer at WilmerHale with access to the US Embassy in Beijing, tried to compromise American diplomats through sexual relationships at "
+      },
+      {
+        "section": "World",
+        "headline": "NSA Urges Urgent Encryption Upgrades as AI Threatens Cryptographic Standards",
+        "gist": "The National Security Agency called on companies to accelerate adoption of \"post-quantum\" cryptography, identifying specific at-risk encryption algorithms that could be broken by advances in AI and qu"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Bitcoin Suffers Longest Bear Market in Its History",
+        "gist": "Bitcoin is trading at roughly half its value from the start of the year and down more than 60% from its October 2025 peak above $126,000, as fears that AI could crack the encryption protecting digital"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Trump Slaps 15% Tariff on Refined Copper, Jolting Metal Markets",
+        "gist": "Copper prices jumped after Trump imposed a new 15% tariff on refined copper imports, set to take effect in January, adding another front to his trade war as markets head into the new year. Oil also ro"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Snap to Pay Up to $500mn Over Teen-Addiction Claims",
+        "gist": "Snap agreed to pay $350 million — potentially rising to $500 million — to settle lawsuits from roughly 38 US states and territories alleging Snapchat was designed with features addictive to children. "
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Sixth Street and Bayview Emerge as Frontrunners for Aldermore Buyout",
+        "gist": "US private capital firms Sixth Street and Bayview are in exclusive talks to acquire Aldermore, the UK mortgage and motor-finance lender, from South African owner FirstRand, in what would be a signific"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Woolworths Takes $650mn Hit From Cyberattacks",
+        "gist": "Australia's largest retailer said cyberattacks forced a shutdown of online sales and left store shelves empty over the Christmas shopping period, costing roughly $650 million in lost revenue — one of "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "SpaceX Engineers Secretly Used Anthropic's Models to Train Grok, Then Got Cut Off",
+        "gist": "Engineers at SpaceX covertly used Anthropic's AI models to help train xAI's Grok chatbot; Anthropic discovered the workaround and revoked access. The episode adds a new wrinkle to the increasingly tan"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Meta's AI Chief Apologizes for Calling Humans 'Retards'",
+        "gist": "Alexandr Wang, Meta's 29-year-old AI chief, apologized after private remarks surfaced in which he dismissed human workers as \"retards\" and \"so stupid\" who would be replaced by AI, claiming the comment"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Texas Data-Center Buildout Could Outstrip the Entire UK Power Grid",
+        "gist": "If every data center planned or under construction in Texas gets built, they would have capacity to consume over 130 gigawatts of power — more than the UK's entire grid produces and more than double t"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "Smartphone Shipments Set for Steepest Drop Since the First iPhone",
+        "gist": "Global smartphone shipments are projected to fall 14% this year, the sharpest decline since 2007, as AI firms' voracious demand for memory chips drives up component costs and forces manufacturers to r"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Gucci Owner's CEO Caught Comparing Richest Customers to Cows to Be 'Milked Like Cows Until Exhaustion'",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Doctor's $263 Million Data-Entry Error for a Single ER Visit Gets Approved by Arbitrators Anyway",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Pope Leo's New Puppy Max Will Be Raised Communally by the Entire Papal Household",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Kim Jong Un Rebukes US Over Cuba Strike While Still Praising Trump",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "UAE to Seek Death Penalty Against FlyDubai Co-Pilot Who Tried to Ax-Attack Captain",
         "gist": ""
       }
     ]
