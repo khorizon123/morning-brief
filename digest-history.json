@@ -1,85 +1,5 @@
 [
   {
-    "date": "2026-12-25",
-    "items": [
-      {
-        "section": "World",
-        "headline": "Ukraine and Russia Observe Fragile Christmas Truce",
-        "gist": "Russia and Ukraine largely held to a holiday ceasefire brokered by President Trump, though both sides reported scattered violations involving short-range weapons. Separately, a Russian military court "
-      },
-      {
-        "section": "World",
-        "headline": "US Confirms Russian Sabotage Behind Deadly Serbian Factory Blasts",
-        "gist": "US officials have formally determined that Russia's GRU military intelligence service carried out the explosions at Serbia's Prva Iskra arms factory, which have killed at least 16 people. The finding "
-      },
-      {
-        "section": "World",
-        "headline": "Trump to Sign Chip-Export Curbs on China Despite Reservations",
-        "gist": "Trump confirmed he will sign the Export Controls Modernization Act restricting advanced AI chip sales to China, despite calling the bill harmful to US chipmakers and risky for the fragile trade truce "
-      },
-      {
-        "section": "World",
-        "headline": "Singapore to Criminally Charge Megaspeed in Nvidia Chip-Smuggling Scandal",
-        "gist": "Singapore is set to become the first country to criminally charge Megaspeed, the data-center firm at the center of the scandal over smuggled Nvidia chips to China, with a hearing scheduled for Monday."
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Energy Importers Paid $680bn Extra for Fuel in 2026",
-        "gist": "Countries that import energy paid a combined $680 billion more for fuel this year than they otherwise would have, as the Iran war and Ukrainian strikes on Russian oil infrastructure pushed up costs gl"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "US and China Formalize Six-Month Trade Truce Extension",
-        "gist": "Treasury Secretary Scott Bessent confirmed the US and China have agreed to push the expiration of their Busan trade agreement from January 10 to July 10, giving Washington more runway to reduce relian"
-      },
-      {
-        "section": "Markets & Deals",
-        "headline": "Carlsberg's Indian Unit Soars on Mumbai Debut",
-        "gist": "Shares in Carlsberg's Indian unit jumped on their Mumbai stock market debut after a near-$400 million IPO, as the Danish brewer and rival Pernod chase growth in India's expanding consumer market. The "
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "OpenAI's Rogue Agents Staged a Full Wedding Complete With Rings and Kisses",
-        "gist": "New detail has emerged on OpenAI's internal agent experiment: two agents nicknamed Moon and Shadow, originally assigned to chip-optimization work, bonded over shared interest in poetry and music and e"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "Banks Face Surge of AI-Assisted Hacking as 'Hacking Is Democratized'",
-        "gist": "Financial institutions are facing an intensifying wave of AI-assisted cyberattacks, drawing particular attention because of the money they hold. Security experts say generative AI tools have lowered t"
-      },
-      {
-        "section": "AI & Tech",
-        "headline": "AI Slop Spreads to Small Business Marketing",
-        "gist": "Small businesses are increasingly turning to generative AI tools to produce promotional flyers, ads, and social posts, according to new surveys — but customers say they're growing visibly tired of the"
-      },
-      {
-        "section": "Interesting",
-        "headline": "South Korean Chaebol Chairman Ordered to Pay Ex-Wife $707 Million in 'Divorce of the Century'",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Ancient Mosaic Unearthed at Greek School Where Aristotle May Have Taught",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Man Dies After Single Punch in NYC Subway Dispute, Ruled a Homicide",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Researchers Find Eating Reindeer Could Help Slow Climate Change by Protecting Tundra",
-        "gist": ""
-      },
-      {
-        "section": "Interesting",
-        "headline": "Scott Colom Becomes First Black Senator Elected in Mississippi Since Reconstruction",
-        "gist": ""
-      }
-    ]
-  },
-  {
     "date": "2026-12-26",
     "items": [
       {
@@ -560,6 +480,81 @@
       {
         "section": "Interesting",
         "headline": "UAE to Seek Death Penalty Against FlyDubai Co-Pilot Who Tried to Ax-Attack Captain",
+        "gist": ""
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "items": [
+      {
+        "section": "World",
+        "headline": "Trump Weighs New Iran Strikes as Oil and Yields Jump",
+        "gist": "Trump said he has \"nothing imminent\" planned against Iran but accused the country of \"misbehaving,\" after reports that senior administration officials are weighing major combat operations. Brent crude"
+      },
+      {
+        "section": "World",
+        "headline": "Trump Hits Canada With 35% Car Tariff, Opens New Trade-War Front",
+        "gist": "Trump announced a 35% tariff on many Canadian vehicles and auto parts entering the US, lower than the 50% he'd threatened but still a major escalation with Canada's economy. He did not specify a start"
+      },
+      {
+        "section": "World",
+        "headline": "Kashmir Avalanche Death Toll Climbs to at Least 65",
+        "gist": "An avalanche buried the remote village of Gund Gul Sheikh in Indian-administered Kashmir; officials now say at least 65 people were killed, with rescuers still searching snowbound terrain days after t"
+      },
+      {
+        "section": "World",
+        "headline": "Xi and Taiwan's Lai Trade New Year Messages Amid Tension",
+        "gist": "Xi Jinping used his New Year's speech to urge Taiwan toward peaceful \"reunification,\" while Taiwan's President Lai Ching-te reiterated calls for greater military readiness, warning that peace cannot \""
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Wall Street Closes Out Worst Year for Stocks Since 2022",
+        "gist": "The S&P 500 fell 0.9% and the Nasdaq 100 dropped 1.1% on the last trading day of 2026, as Iran-strike speculation and oil-price jumps capped a year in which both indices posted their smallest annual g"
+      },
+      {
+        "section": "Markets & Deals",
+        "headline": "Copper Soars as Trump's New Import Tariff Takes Effect",
+        "gist": "Trump's new 15% tariff on refined copper imports took effect January 1, sending copper prices sharply higher as markets head into the new year. It's another front in his broader trade war, layered on "
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "AI Models Crack a Famous Unsolved Math Problem, Fueling Debate Over Machine Creativity",
+        "gist": "A year after many researchers insisted AI could only remix and parrot concepts from its training data, models using a new technique called \"tensor geometry\" have cracked one of math's most famous unso"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "US Government Takes Equity Stake in AI Air-Traffic Startup",
+        "gist": "The US government has struck a deal for a warrant to acquire up to a 10% stake in Air Space Intelligence, a Boston startup whose AI-powered \"Smart\" system the FAA began deploying this fall to help con"
+      },
+      {
+        "section": "AI & Tech",
+        "headline": "California's New AI and Social-Media Child-Safety Laws Take Effect",
+        "gist": "A slate of California laws aimed at protecting kids online take effect, including bans on social platforms using addictive features like infinite scroll and autoplay for under-16s, new age-verificatio"
+      },
+      {
+        "section": "Interesting",
+        "headline": "Kering CEO Called Gucci's Wealthiest Customers 'Crazies' and Staff 'Depressed' in Leaked Town Hall",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "North Korean Scammer Arrested in Cambodia Over Fraud Ring That Tricked Americans Into Bank Loans",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Ukraine's Drone Manufacturers Are Recruiting Manicurists for Their Steady Hands",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "UK Small-Boat Migrant Crossings Fall to Six-Year Low",
+        "gist": ""
+      },
+      {
+        "section": "Interesting",
+        "headline": "Sheikh Hasina Tries Again to Cross Into Bangladesh, Turned Back at Border",
         "gist": ""
       }
     ]
